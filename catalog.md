@@ -69,11 +69,8 @@ Batch 3, added 2026-12-29 (phone). Title, artist, year, medium and source unknow
 | [051](sets/03-batch-3/images/051.jpg) | Photographic-looking portrait of a person with gold swirl patterns painted over the face and neck, looking down at a glowing cyan holographic interface ring. |
 | [052](sets/03-batch-3/images/052.jpg) | Four-panel grid of cyborg portraits in Nouveau frames: pink-neon robot skull, purple-plated face with eyes closed, dark face with orange glowing cables, cyan glitch face. |
 | [053](sets/03-batch-3/images/053.jpg) | Crop of the cyan glitch-face panel from 052 at its own size. |
-| [054](sets/03-batch-3/images/054.jpg) | Tiny figure walking toward a huge fallen robot head in a blue wasteland; its eye throws a red-orange pool of light. Very dark top, strong single light source. |
-| [055](sets/03-batch-3/images/055.jpg) | Giant tree on a river plain under stars, every surface built from dense coiled texture; green, orange and teal. Folk-art, almost embroidered look. |
 | [056](sets/03-batch-3/images/056.jpg) | Tan cyborg woman, eyes closed, biting into a pink brain held by a black robot hand; cream background with a red seal stamp. Clean illustration, darkly funny. |
 | [057](sets/03-batch-3/images/057.jpg) | Variation of 056: more cracked and skull-like face, same pose and seal stamp. |
-| [058](sets/03-batch-3/images/058.jpg) | Giant bearded cosmic elder made of fiery nebula cradling a glowing doorway; a tiny figure walks toward it; faint gold geometric grid lines. |
 
 ## Patterns seen in batch 1
 - Art Nouveau framing in most pieces: arched panels, whiplash scrollwork borders, tarot/card proportions (2:3 portrait).
@@ -92,8 +89,7 @@ Batch 3, added 2026-12-29 (phone). Title, artist, year, medium and source unknow
 ## Patterns added by batch 3
 - The mind gets literal and surgical: opened skulls, self-surgery with scalpels, brains in jars, a cyborg eating a brain (043–047, 056–057). Darker humor and body horror enter for the first time.
 - The faceless or eyes-closed robed monk keeps returning as the main character (044, 047–050).
-- Scale contrast: a tiny human figure facing something vast and glowing (054, 058).
-- New outliers: dense coiled-texture folk-art landscape (055), clean cream-background illustration with seal stamps (056–057), and one near-photographic portrait (051).
+- New outliers: clean cream-background illustration with seal stamps (056–057), and one near-photographic portrait (051).
 
 
 ## Source note

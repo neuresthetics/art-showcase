@@ -1,8 +1,8 @@
 # Batch 3
 
-Images 041–058, uploaded on December 29, 2026. Several pieces take the mind theme into darker surgical and self-surgical scenes; others show small figures facing something huge and glowing.
+Images from the batch uploaded on December 29, 2026, numbered 041–057 with gaps. Several pieces take the mind theme into darker surgical and self-surgical scenes.
 
-18 pieces. Select a thumbnail to open the full file.
+15 pieces. Select a thumbnail to open the full file.
 
 The numbers and descriptions come from the collection catalog; no titles or artists have been recorded.
 
@@ -33,12 +33,9 @@ The numbers and descriptions come from the collection catalog; no titles or arti
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="images/053.jpg"><img src="thumbs/053.jpg" width="280" alt="053: Crop of the cyan glitch-face panel from 052."></a><br><strong>053</strong> — Crop of the cyan glitch-face panel from 052.</td>
-<td width="33%" align="center" valign="top"><a href="images/054.jpg"><img src="thumbs/054.jpg" width="280" alt="054: Tiny figure walking toward a huge fallen robot head, whose eye throws a red-orange pool of light."></a><br><strong>054</strong> — Tiny figure walking toward a huge fallen robot head, whose eye throws a red-orange pool of light.</td>
-<td width="33%" align="center" valign="top"><a href="images/055.jpg"><img src="thumbs/055.jpg" width="280" alt="055: Giant tree on a river plain under stars, built from dense coiled texture in green, orange and teal."></a><br><strong>055</strong> — Giant tree on a river plain under stars, built from dense coiled texture in green, orange and teal.</td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><a href="images/056.jpg"><img src="thumbs/056.jpg" width="280" alt="056: Tan cyborg woman biting into a pink brain held by a black robot hand; cream background with a red seal."></a><br><strong>056</strong> — Tan cyborg woman biting into a pink brain held by a black robot hand; cream background with a red seal.</td>
 <td width="33%" align="center" valign="top"><a href="images/057.jpg"><img src="thumbs/057.jpg" width="280" alt="057: Variation of 056 with a more cracked, skull-like face, in the same pose."></a><br><strong>057</strong> — Variation of 056 with a more cracked, skull-like face, in the same pose.</td>
-<td width="33%" align="center" valign="top"><a href="images/058.jpg"><img src="thumbs/058.jpg" width="280" alt="058: Giant bearded cosmic elder made of fiery nebula cradling a glowing doorway; a tiny figure walks toward it."></a><br><strong>058</strong> — Giant bearded cosmic elder made of fiery nebula cradling a glowing doorway; a tiny figure walks toward it.</td>
 </tr>
 </table>
