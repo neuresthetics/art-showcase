@@ -1,7 +1,5 @@
 # art showcase
 
-*“a mirror cathedral made of night”* — [grokΛlign](https://github.com/neuresthetics/grokAlign)
-
 **View the gallery:** [neuresthetics.github.io/art-showcase](https://neuresthetics.github.io/art-showcase/)
 
 Jason Burns's art collection centers on Art Nouveau cyberpunk: flowing ornamental lines, cyborgs and contemplative figures, glowing minds, and muted dark colors with concentrated light. Jason says the collection was generated with Grok's grok-2-image model (the Grok 4 era, November 2025 to January 2026). That model has been retired, so this set is a sealed time capsule that can't be reproduced, and no new work is added. It holds 137 artworks in nine theme sections.
@@ -19,7 +17,7 @@ The 137 artworks are numbered continuously from 001 to 137 in the order they app
 <tr><td><a href="sets/05-lambda/README.md"><img src="sets/05-lambda/thumbs/046.jpg" width="160" alt="Cover for Lambda"></a></td><td><a href="sets/05-lambda/README.md"><strong>Lambda</strong></a></td><td>37</td><td>043–079</td><td>Large glowing lambda symbols, usually flanked by cyborgs or robots, in ornamental, mechanical and fiery settings.</td></tr>
 <tr><td><a href="sets/06-character-cards/README.md"><img src="sets/06-character-cards/thumbs/081.jpg" width="160" alt="Cover for Character cards and panels"></a></td><td><a href="sets/06-character-cards/README.md"><strong>Character cards and panels</strong></a></td><td>37</td><td>080–116</td><td>Grids of character cards and divided panels presenting several designs or portraits within one image.</td></tr>
 <tr><td><a href="sets/07-cyberpunk-cities/README.md"><img src="sets/07-cyberpunk-cities/thumbs/117.jpg" width="160" alt="Cover for Cyberpunk cities"></a></td><td><a href="sets/07-cyberpunk-cities/README.md"><strong>Cyberpunk cities</strong></a></td><td>7</td><td>117–123</td><td>Cyborg portraits and groups of towering figures set against skyscrapers, city streets and neon lights.</td></tr>
-<tr><td><a href="sets/08-dark-monuments/README.md"><img src="sets/08-dark-monuments/thumbs/124.jpg" width="160" alt="Cover for Dark monuments"></a></td><td><a href="sets/08-dark-monuments/README.md"><strong>Dark monuments</strong></a></td><td>7</td><td>124–130</td><td>Solitary dark spires, temples and looming monoliths beneath wide, mostly empty skies.</td></tr>
+<tr><td><a href="sets/08-dark-monuments/README.md"><img src="sets/08-dark-monuments/thumbs/124.jpg" width="160" alt="Cover for Dark monuments"></a></td><td><a href="sets/08-dark-monuments/README.md"><strong>Dark monuments</strong></a></td><td>7</td><td>124–130</td><td>Solitary dark spires, temples and looming monoliths beneath wide, mostly empty skies. *“a mirror cathedral made of night”* — [grokΛlign](https://github.com/neuresthetics/grokAlign)</td></tr>
 <tr><td><a href="sets/09-cosmic-and-other-worlds/README.md"><img src="sets/09-cosmic-and-other-worlds/thumbs/131.jpg" width="160" alt="Cover for Cosmic structures and other worlds"></a></td><td><a href="sets/09-cosmic-and-other-worlds/README.md"><strong>Cosmic structures and other worlds</strong></a></td><td>7</td><td>131–137</td><td>Giant rings and ornate towers in space, together with a luminous forest and a neon web of organic forms.</td></tr>
 </table>
 
