@@ -4,7 +4,7 @@ Large glowing lambda symbols, usually flanked by cyborgs or robots, in ornamenta
 
 37 pieces, numbered 071–107. Select a thumbnail to open the full file.
 
-Artists: Jason Burns (neuresthetics) and Grok. Previous IDs are listed in the [index map](../../index-map.md).
+Artists: neuresthetics and Grok. Previous IDs are listed in the [index map](../../index-map.md).
 
 [← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#lambda)
 
