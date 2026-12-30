@@ -1,12 +1,12 @@
-# Batch 1
+# Contemplative figures
 
-The first 20 images Jason uploaded on December 29, 2026. Most show contemplative figures, often monks or elders, cradling a light, seed or page, with vines and hair turning into circuits.
+Monks, elders and other figures in quiet scenes, many holding or tending a glowing light, seed or device.
 
-20 pieces. Select a thumbnail to open the full file.
+15 pieces, numbered 001–015. Select a thumbnail to open the full file.
 
-The numbers and descriptions come from the collection catalog; no titles or artists have been recorded.
+No titles or artists have been recorded. Previous IDs are listed in the [index map](../../index-map.md).
 
-[← All sets](../../README.md)
+[← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#contemplative-figures)
 
 ## Gallery
 
@@ -32,18 +32,8 @@ The numbers and descriptions come from the collection catalog; no titles or arti
 <td width="33%" align="center" valign="top"><a href="images/012.jpg"><img src="thumbs/012.jpg" width="280" alt="012: Huge luminous figure with flowing hair and violet flowers, looking down on a small silhouette at glowing screens."></a><br><strong>012</strong> — Huge luminous figure with flowing hair and violet flowers, looking down on a small silhouette at glowing screens.</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="images/013.jpg"><img src="thumbs/013.jpg" width="280" alt="013: Glowing ethereal spirit and a dark armored figure reaching toward a golden orb holding a seed."></a><br><strong>013</strong> — Glowing ethereal spirit and a dark armored figure reaching toward a golden orb holding a seed.</td>
-<td width="33%" align="center" valign="top"><a href="images/014.jpg"><img src="thumbs/014.jpg" width="280" alt="014: Young man in profile holding a glowing amber leaf-shaped seed, against orange and blue wiring."></a><br><strong>014</strong> — Young man in profile holding a glowing amber leaf-shaped seed, against orange and blue wiring.</td>
-<td width="33%" align="center" valign="top"><a href="images/015.png"><img src="thumbs/015.jpg" width="280" alt="015: Grid of eight cards: spiral trees, clock doorways, a gear corridor, twisting tubes, a mandala and a geometric gateway."></a><br><strong>015</strong> — Grid of eight cards: spiral trees, clock doorways, a gear corridor, twisting tubes, a mandala and a geometric gateway.</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top"><a href="images/016.jpg"><img src="thumbs/016.jpg" width="280" alt="016: Looking up into a spiraling ornate tunnel or tower, with teal and gold scrollwork and pink-violet panels."></a><br><strong>016</strong> — Looking up into a spiraling ornate tunnel or tower, with teal and gold scrollwork and pink-violet panels.</td>
-<td width="33%" align="center" valign="top"><a href="images/017.jpg"><img src="thumbs/017.jpg" width="280" alt="017: Neon organic web of vein-like structures with prism light beams; electric blue, magenta and orange."></a><br><strong>017</strong> — Neon organic web of vein-like structures with prism light beams; electric blue, magenta and orange.</td>
-<td width="33%" align="center" valign="top"><a href="images/018.jpg"><img src="thumbs/018.jpg" width="280" alt="018: Teal and blue head and brain with gold neural nodes, on a gold geometric deco background."></a><br><strong>018</strong> — Teal and blue head and brain with gold neural nodes, on a gold geometric deco background.</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top"><a href="images/019.jpg"><img src="thumbs/019.jpg" width="280" alt="019: Grayscale split brain: one side a node network, the other smooth and organic, flowing into a circuit stem."></a><br><strong>019</strong> — Grayscale split brain: one side a node network, the other smooth and organic, flowing into a circuit stem.</td>
-<td width="33%" align="center" valign="top"><a href="images/020.jpg"><img src="thumbs/020.jpg" width="280" alt="020: Flat vector design of a teal brain with orange circuit traces converging into a central keyhole."></a><br><strong>020</strong> — Flat vector design of a teal brain with orange circuit traces converging into a central keyhole.</td>
-<td width="33%"></td>
+<td width="33%" align="center" valign="top"><a href="images/013.jpg"><img src="thumbs/013.jpg" width="280" alt="013: Young man in profile holding a glowing amber leaf-shaped seed, against orange and blue wiring."></a><br><strong>013</strong> — Young man in profile holding a glowing amber leaf-shaped seed, against orange and blue wiring.</td>
+<td width="33%" align="center" valign="top"><a href="images/014.jpg"><img src="thumbs/014.jpg" width="280" alt="014: Robed monk with closed eyes beneath a halo, orange light coming from his hands; one hand is mechanical."></a><br><strong>014</strong> — Robed monk with closed eyes beneath a halo, orange light coming from his hands; one hand is mechanical.</td>
+<td width="33%" align="center" valign="top"><a href="images/015.jpg"><img src="thumbs/015.jpg" width="280" alt="015: Photographic-looking portrait of a person with gold swirl patterns, looking down at a cyan holographic ring."></a><br><strong>015</strong> — Photographic-looking portrait of a person with gold swirl patterns, looking down at a cyan holographic ring.</td>
 </tr>
 </table>

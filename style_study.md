@@ -1,5 +1,9 @@
 # grokAlign style study
 
+[← All sets](README.md)
+
+> **Numbering changed:** The web gallery was reorganized by theme and renumbered 001–137. This document retains the original IDs (such as 027 and GA04); see the [index map](index-map.md) for current numbers. Original 052 was removed as a duplicate of original GA21, which was kept.
+
 Private study of GA01–GA83, based on viewing every image. These were generated with Grok, according to Jason probably around version 4 (uncertain). GA numbers follow the catalog. The groupings below are descriptive and overlap; they are not titles.
 
 ## Overall character
