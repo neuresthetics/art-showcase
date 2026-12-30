@@ -4,7 +4,7 @@ Figures gather around or reach toward luminous spheres and a shining golden cube
 
 7 pieces, numbered 064–070. Select a thumbnail to open the full file.
 
-No titles or artists have been recorded. Previous IDs are listed in the [index map](../../index-map.md).
+Artists: Jason Burns (neuresthetics) and Grok. Previous IDs are listed in the [index map](../../index-map.md).
 
 [← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#orbs-and-relics)
 

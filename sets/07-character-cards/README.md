@@ -4,7 +4,7 @@ Grids of character cards and divided panels presenting several designs or portra
 
 37 pieces, numbered 108–144. Select a thumbnail to open the full file.
 
-No titles or artists have been recorded. Previous IDs are listed in the [index map](../../index-map.md).
+Artists: Jason Burns (neuresthetics) and Grok. Previous IDs are listed in the [index map](../../index-map.md).
 
 [← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#character-cards)
 

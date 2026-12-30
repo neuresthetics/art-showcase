@@ -4,7 +4,7 @@ Cyborg portraits and groups of towering figures set against skyscrapers, city st
 
 15 pieces, numbered 039–053. Select a thumbnail to open the full file.
 
-No titles or artists have been recorded. Previous IDs are listed in the [index map](../../index-map.md).
+Artists: Jason Burns (neuresthetics) and Grok. Previous IDs are listed in the [index map](../../index-map.md).
 
 [← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#cyberpunk-cities)
 

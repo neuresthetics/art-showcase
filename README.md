@@ -30,4 +30,6 @@ The 181 artworks are numbered continuously from 001 to 181 in the order they app
 
 ## Web gallery
 
-Clone the repository and open [index.html](index.html) in a browser to view the dark-themed gallery with a lightbox. It is a static page with no external dependencies. The pieces have no recorded titles or artists; each is labeled with its current gallery number.
+Clone the repository and open [index.html](index.html) in a browser to view the dark-themed gallery with a lightbox. It is a static page with no external dependencies. Each piece is labeled with its current gallery number.
+
+Artists: Jason Burns ([neuresthetics](https://github.com/neuresthetics)) and Grok.

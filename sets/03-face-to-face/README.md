@@ -4,7 +4,7 @@ Pairs of machine heads meeting eye to eye.
 
 3 pieces, numbered 054–056. Select a thumbnail to open the full file.
 
-No titles or artists have been recorded. Previous IDs are listed in the [index map](../../index-map.md).
+Artists: Jason Burns (neuresthetics) and Grok. Previous IDs are listed in the [index map](../../index-map.md).
 
 [← All sets](../../README.md) · [View this section on the web gallery](https://neuresthetics.github.io/art-showcase/#face-to-face)
 
