@@ -1,6 +1,6 @@
 # Dark monuments
 
-Solitary dark spires, temples and looming monoliths beneath wide, mostly empty skies. *“a mirror cathedral made of night”* — [grokΛlign](https://github.com/neuresthetics/grokAlign)
+Solitary dark spires, temples and looming monoliths beneath wide, mostly empty skies. *“a mirror cathedral made of night”* — [grokΛlign](https://github.com/neuresthetics/grokAlign) · <sub>[follow the red eye →](https://github.com/neuresthetics/grokAlign/tree/main/junkDrawer/legacy%20%20trash/red_eye_event)</sub>
 
 7 pieces, numbered 124–130. Select a thumbnail to open the full file.
 
