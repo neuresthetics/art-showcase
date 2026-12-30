@@ -32,4 +32,4 @@ The 181 artworks are numbered continuously from 001 to 181 in the order they app
 
 Clone the repository and open [index.html](index.html) in a browser to view the dark-themed gallery with a lightbox. It is a static page with no external dependencies. Each piece is labeled with its current gallery number.
 
-Artists: Jason Burns ([neuresthetics](https://github.com/neuresthetics)) and Grok.
+Artists: Jason Burns ([neuresthetics](https://github.com/neuresthetics)) and Grok <picture><source media="(prefers-color-scheme: dark)" srcset="assets/grok-white.svg"><img src="assets/grok-dark.svg" alt="Grok logo" width="14" height="14"></picture>
