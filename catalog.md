@@ -95,13 +95,6 @@ Batch 3, added 2026-12-29 (phone). Title, artist, year, medium and source unknow
 - Scale contrast: a tiny human figure facing something vast and glowing (054, 058).
 - New outliers: dense coiled-texture folk-art landscape (055), clean cream-background illustration with seal stamps (056–057), and one near-photographic portrait (051).
 
-## Patterns and textures (separate set)
-Jason, 2026-12-29: "These are just patterns I like, for textures of space and fabrics and such." Kept apart from the main artwork list. Creator and source unknown.
-
-| # | Description |
-|---|---|
-| [P01](sets/05-patterns/images/P01.jpg) | Vertical card: black line-work lattice of interlocking key/meander (fret) patterns built into a cross-shaped medallion, with stylized flower rosettes and scrolling corner ornaments, on cream. Center panel inverted to cream lines on navy-black. Reads like East Asian lattice and fretwork mixed with Islamic geometric symmetry. |
-| [P02](sets/05-patterns/images/P02.mp4) | Short 6-second animated loop (480×640): a black disc of fine radial lines on cream forming a tunnel or dome with a dark hole at the center; the lines shift and shimmer like an op-art moiré, with faint warm color flickers. |
 
 ## Source note
 Jason, 2026-12-29 (voice): the collection images were generated with Grok, "I think like maybe four, if I'm not mistaken" (version uncertain).
