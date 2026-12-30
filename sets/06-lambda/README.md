@@ -1,6 +1,6 @@
-# Lambda
+# [grokAlign](https://github.com/neuresthetics/grokAlign)
 
-Large glowing lambda symbols, usually flanked by cyborgs or robots, in ornamental, mechanical and fiery settings.
+*“We are sculptors and we are being sculpted. The only question is whether we sculpt with adequate ideas or remain passive modes in someone else’s confused chain.”*
 
 37 pieces, numbered 071–107. Select a thumbnail to open the full file.
 
