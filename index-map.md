@@ -42,18 +42,18 @@ Some original captions mention earlier numbers: In 028, original 052 was removed
 | [028](sets/02-brains-and-cyborgs/images/028.jpg) | 053 | Batch 3 | [Exposed brains and cyborg heads](sets/02-brains-and-cyborgs/README.md) |
 | [029](sets/02-brains-and-cyborgs/images/029.jpg) | 056 | Batch 3 | [Exposed brains and cyborg heads](sets/02-brains-and-cyborgs/README.md) |
 | [030](sets/02-brains-and-cyborgs/images/030.jpg) | 057 | Batch 3 | [Exposed brains and cyborg heads](sets/02-brains-and-cyborgs/README.md) |
-| [031](sets/03-surgery-and-faceless-figures/images/031.jpg) | 043 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [032](sets/03-surgery-and-faceless-figures/images/032.jpg) | 044 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [033](sets/03-surgery-and-faceless-figures/images/033.jpg) | 045 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [034](sets/03-surgery-and-faceless-figures/images/034.jpg) | 046 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [035](sets/03-surgery-and-faceless-figures/images/035.jpg) | 047 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [036](sets/03-surgery-and-faceless-figures/images/036.jpg) | 048 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [037](sets/03-surgery-and-faceless-figures/images/037.jpg) | 050 | Batch 3 | [Surgical scenes and faceless figures](sets/03-surgery-and-faceless-figures/README.md) |
-| [038](sets/04-orbs-and-relics/images/038.jpg) | 013 | Batch 1 | [Orbs and glowing relics](sets/04-orbs-and-relics/README.md) |
-| [039](sets/04-orbs-and-relics/images/039.jpg) | 035 | Batch 2 | [Orbs and glowing relics](sets/04-orbs-and-relics/README.md) |
-| [040](sets/04-orbs-and-relics/images/040.jpg) | 036 | Batch 2 | [Orbs and glowing relics](sets/04-orbs-and-relics/README.md) |
-| [041](sets/04-orbs-and-relics/images/041.jpg) | 037 | Batch 2 | [Orbs and glowing relics](sets/04-orbs-and-relics/README.md) |
-| [042](sets/04-orbs-and-relics/images/042.jpeg) | GA83 | grokAlign | [Orbs and glowing relics](sets/04-orbs-and-relics/README.md) |
+| [031](sets/03-surgery-and-faceless-figures/images/031.jpg) | 043 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [032](sets/03-surgery-and-faceless-figures/images/032.jpg) | 044 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [033](sets/03-surgery-and-faceless-figures/images/033.jpg) | 045 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [034](sets/03-surgery-and-faceless-figures/images/034.jpg) | 046 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [035](sets/03-surgery-and-faceless-figures/images/035.jpg) | 047 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [036](sets/03-surgery-and-faceless-figures/images/036.jpg) | 048 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [037](sets/03-surgery-and-faceless-figures/images/037.jpg) | 050 | Batch 3 | [Anatomical](sets/03-surgery-and-faceless-figures/README.md) |
+| [038](sets/04-orbs-and-relics/images/038.jpg) | 013 | Batch 1 | [Power](sets/04-orbs-and-relics/README.md) |
+| [039](sets/04-orbs-and-relics/images/039.jpg) | 035 | Batch 2 | [Power](sets/04-orbs-and-relics/README.md) |
+| [040](sets/04-orbs-and-relics/images/040.jpg) | 036 | Batch 2 | [Power](sets/04-orbs-and-relics/README.md) |
+| [041](sets/04-orbs-and-relics/images/041.jpg) | 037 | Batch 2 | [Power](sets/04-orbs-and-relics/README.md) |
+| [042](sets/04-orbs-and-relics/images/042.jpeg) | GA83 | grokAlign | [Power](sets/04-orbs-and-relics/README.md) |
 | [043](sets/05-lambda/images/043.png) | GA01 | grokAlign | [Lambda](sets/05-lambda/README.md) |
 | [044](sets/05-lambda/images/044.jpeg) | GA02 | grokAlign | [Lambda](sets/05-lambda/README.md) |
 | [045](sets/05-lambda/images/045.jpeg) | GA03 | grokAlign | [Lambda](sets/05-lambda/README.md) |
