@@ -65,9 +65,9 @@ The [catalog](catalog.md), [style study](style_study.md) and [grokAlign sources]
 | [051](sets/02-cyberpunk-cities/images/051.jpg) | 013 | N30 | Added 2026-12-29 | [Cyberpunk cities](sets/02-cyberpunk-cities/README.md) | — |
 | [052](sets/02-cyberpunk-cities/images/052.jpg) | 014 | GA32 | grokAlign | [Cyberpunk cities](sets/02-cyberpunk-cities/README.md) | — |
 | [053](sets/02-cyberpunk-cities/images/053.jpg) | 015 | GA35 | grokAlign | [Cyberpunk cities](sets/02-cyberpunk-cities/README.md) | — |
-| [054](sets/03-face-to-face/images/054.jpg) | 016 | N11 | Added 2026-12-29 | [Face to face](sets/03-face-to-face/README.md) | `IMG_6416.jpg` |
-| [055](sets/03-face-to-face/images/055.jpg) | 017 | N12 | Added 2026-12-29 | [Face to face](sets/03-face-to-face/README.md) | `IMG_6417.jpg` |
-| [056](sets/03-face-to-face/images/056.jpg) | 018 | N13 | Added 2026-12-29 | [Face to face](sets/03-face-to-face/README.md) | `IMG_6418.jpg` |
+| [054](sets/03-face-to-face/images/054.jpg) | 016 | N11 | Added 2026-12-29 | [Steelman Collider](sets/03-face-to-face/README.md) | `IMG_6416.jpg` |
+| [055](sets/03-face-to-face/images/055.jpg) | 017 | N12 | Added 2026-12-29 | [Steelman Collider](sets/03-face-to-face/README.md) | `IMG_6417.jpg` |
+| [056](sets/03-face-to-face/images/056.jpg) | 018 | N13 | Added 2026-12-29 | [Steelman Collider](sets/03-face-to-face/README.md) | `IMG_6418.jpg` |
 | [057](sets/04-dark-monuments/images/057.jpeg) | 019 | GA59 | grokAlign | [Dark monuments](sets/04-dark-monuments/README.md) | — |
 | [058](sets/04-dark-monuments/images/058.jpeg) | 020 | GA60 | grokAlign | [Dark monuments](sets/04-dark-monuments/README.md) | — |
 | [059](sets/04-dark-monuments/images/059.jpeg) | 021 | GA61 | grokAlign | [Dark monuments](sets/04-dark-monuments/README.md) | — |
