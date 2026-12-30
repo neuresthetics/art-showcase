@@ -2,6 +2,8 @@
 
 **View the gallery:** [neuresthetics.github.io/art-showcase](https://neuresthetics.github.io/art-showcase/)
 
+**Main site:** [neuresthetics.github.io](https://neuresthetics.github.io/)
+
 Jason Burns's art collection centers on Art Nouveau cyberpunk: flowing ornamental lines, cyborgs and contemplative figures, glowing minds, and muted dark colors with concentrated light. The original set was generated with Grok's grok-2-image model, November 2025 to January 2026. It holds 181 artworks in nine theme sections.
 
 ## Sets
