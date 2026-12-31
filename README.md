@@ -26,6 +26,7 @@ The 181 artworks are numbered continuously from 001 to 181 in the order they app
 ## Style study and catalog
 
 - [Index map](index-map.md): current numbers mapped to previous gallery numbers and original batch, grokAlign and new-piece IDs.
+- [Keepers](keepers/README.md): new pieces picked to keep, made with Grok after the original set.
 - [grokAlign style study](style_study.md): color, depth, selective focus, detail and variation across the grokAlign images.
 - [Full collection catalog](catalog.md): the original catalog descriptions.
 - [grokAlign sources](grokalign-sources.md): original source paths and dates for the grokAlign images.
