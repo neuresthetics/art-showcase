@@ -17530,5 +17530,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 975,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP proposed grid-locked dusk town scene: whole-cell tiers around giant trunks, with a plank bridge spanning between them",
+  "image": "images/0975_2027-01-01_1334_canopy-tiers-town-dusk-scene.png",
+  "thumb": "thumbs/0975_2027-01-01_1334_canopy-tiers-town-dusk-scene.webp",
+  "width": 320,
+  "height": 236,
+  "originalWidth": 2600,
+  "originalHeight": 1920,
+  "format": "PNG",
+  "bytes": 822599,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
