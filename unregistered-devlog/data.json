@@ -14608,6 +14608,22 @@
   "copies": 0
  },
  {
+  "number": 928,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Lumen, escaped lab bioform, idle, move, melee, hit, death and calm pose in 4 iso facings",
+  "image": "images/0928_2027-01-01_1310_lumen-lab-bioform-preview.png",
+  "thumb": "thumbs/0928_2027-01-01_1310_lumen-lab-bioform-preview.webp",
+  "width": 320,
+  "height": 104,
+  "originalWidth": 3118,
+  "originalHeight": 1012,
+  "format": "PNG",
+  "bytes": 74918,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 909,
   "date": "2027-01-01",
   "time": "13:10",
