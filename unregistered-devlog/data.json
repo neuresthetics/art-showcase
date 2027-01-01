@@ -18574,5 +18574,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1033,
+  "date": "2027-01-01",
+  "time": "13:54",
+  "caption": "WIP proposed: dock town grid overlay. Walkable cells tinted, plank decks and the winding path marked, stair blocks highlighted, water shown; every cell whole, no half tiles",
+  "image": "images/1033_2027-01-01_1354_dock-town-grid-overlay.png",
+  "thumb": "thumbs/1033_2027-01-01_1354_dock-town-grid-overlay.webp",
+  "width": 320,
+  "height": 216,
+  "originalWidth": 3568,
+  "originalHeight": 2408,
+  "format": "PNG",
+  "bytes": 549824,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
