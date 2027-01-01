@@ -17874,6 +17874,24 @@
   "official": true
  },
  {
+  "number": 1000,
+  "date": "2027-01-01",
+  "time": "13:41",
+  "caption": "WIP proposed grid overlay on the cubic town: walkable cells tinted, trunk cells marked, every cell whole",
+  "image": "images/1000_2027-01-01_1341_canopy-cubic-grid-overlay.png",
+  "thumb": "thumbs/1000_2027-01-01_1341_canopy-cubic-grid-overlay.webp",
+  "width": 320,
+  "height": 235,
+  "originalWidth": 3000,
+  "originalHeight": 2200,
+  "format": "PNG",
+  "bytes": 348516,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 996,
   "date": "2027-01-01",
   "time": "13:41",
