@@ -8878,5 +8878,15 @@
   "thumb": "thumbs/0888_2027-01-01_1305_shotgun-preview.webp",
   "width": 320,
   "height": 708
+ },
+ {
+  "number": 889,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP sprite sheet: ladder climb (mount, up, down, dismount) and stair walk (up, down) for the hero and 3 combat crew, 4 iso facings, 96x96 cells",
+  "image": "images/0889_2027-01-01_1305_ladder-stairs-crew.png",
+  "thumb": "thumbs/0889_2027-01-01_1305_ladder-stairs-crew.webp",
+  "width": 320,
+  "height": 528
  }
 ]
