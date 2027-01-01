@@ -21112,5 +21112,41 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1174,
+  "date": "2027-01-01",
+  "time": "14:22",
+  "caption": "WIP proposed: mountain passage, terrain plus props. A long ascent built from whole cells, with stepped cliffs, stair blocks, half-height steps, switchback ledges and a plank-deck bridge over a gap, climbing from the cloud sea to the goat and herb terrace of the mountaintop town v3",
+  "image": "images/1174_2027-01-01_1422_mountain-passage-v3-terrain-props.png",
+  "thumb": "thumbs/1174_2027-01-01_1422_mountain-passage-v3-terrain-props.webp",
+  "width": 320,
+  "height": 196,
+  "originalWidth": 6848,
+  "originalHeight": 4196,
+  "format": "PNG",
+  "bytes": 1622631,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1175,
+  "date": "2027-01-01",
+  "time": "14:22",
+  "caption": "WIP proposed: mountain passage grid overlay. Walkable cells tinted, stair blocks and the plank bridge marked; whole-cell footprints, half-height steps are 8 px",
+  "image": "images/1175_2027-01-01_1422_mountain-passage-v3-grid-overlay.png",
+  "thumb": "thumbs/1175_2027-01-01_1422_mountain-passage-v3-grid-overlay.webp",
+  "width": 320,
+  "height": 196,
+  "originalWidth": 6848,
+  "originalHeight": 4196,
+  "format": "PNG",
+  "bytes": 1774166,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
