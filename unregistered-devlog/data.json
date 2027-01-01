@@ -18072,6 +18072,24 @@
   "official": true
  },
  {
+  "number": 1012,
+  "date": "2027-01-01",
+  "time": "13:43",
+  "caption": "WIP v2 creature sprite sheet: crawler brute boss, reptile base with fungal growth, 4 iso facings",
+  "image": "images/1012_2027-01-01_1343_crawler-brute-boss-preview.png",
+  "thumb": "thumbs/1012_2027-01-01_1343_crawler-brute-boss-preview.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 9374,
+  "originalHeight": 1356,
+  "format": "PNG",
+  "bytes": 317144,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1001,
   "date": "2027-01-01",
   "time": "13:43",
