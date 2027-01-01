@@ -18288,6 +18288,24 @@
   "official": true
  },
  {
+  "number": 1023,
+  "date": "2027-01-01",
+  "time": "13:45",
+  "caption": "WIP v2 creature sprite sheet: jungle boar, reptile base with fungal growth, 4 iso facings",
+  "image": "images/1023_2027-01-01_1345_jungle-boar-preview.png",
+  "thumb": "thumbs/1023_2027-01-01_1345_jungle-boar-preview.webp",
+  "width": 320,
+  "height": 63,
+  "originalWidth": 5290,
+  "originalHeight": 1036,
+  "format": "PNG",
+  "bytes": 134236,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1005,
   "date": "2027-01-01",
   "time": "13:46",
