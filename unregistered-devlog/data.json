@@ -18198,6 +18198,24 @@
   "official": true
  },
  {
+  "number": 1020,
+  "date": "2027-01-01",
+  "time": "13:44",
+  "caption": "WIP v2 creature sprite sheet: bloom glider, reptile base with fungal growth, 4 iso facings",
+  "image": "images/1020_2027-01-01_1344_bloom-glider-preview.png",
+  "thumb": "thumbs/1020_2027-01-01_1344_bloom-glider-preview.webp",
+  "width": 320,
+  "height": 81,
+  "originalWidth": 5974,
+  "originalHeight": 1516,
+  "format": "PNG",
+  "bytes": 145459,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1003,
   "date": "2027-01-01",
   "time": "13:45",
