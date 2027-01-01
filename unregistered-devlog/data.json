@@ -18504,6 +18504,24 @@
   "official": true
  },
  {
+  "number": 1031,
+  "date": "2027-01-01",
+  "time": "13:53",
+  "caption": "WIP proposed grid overlay on the revised wide dispersed canopy map: walkable cells tinted, trunk cells marked, every cell whole",
+  "image": "images/1031_2027-01-01_1353_canopy-wide-grid-overlay.png",
+  "thumb": "thumbs/1031_2027-01-01_1353_canopy-wide-grid-overlay.webp",
+  "width": 320,
+  "height": 249,
+  "originalWidth": 2700,
+  "originalHeight": 2100,
+  "format": "PNG",
+  "bytes": 399299,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1027,
   "date": "2027-01-01",
   "time": "13:53",
