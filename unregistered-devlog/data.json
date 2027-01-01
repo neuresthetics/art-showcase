@@ -14286,5 +14286,21 @@
   "bytes": 410211,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0
+ },
+ {
+  "number": 894,
+  "date": "2027-01-01",
+  "time": "13:06",
+  "caption": "WIP creature sprites: Jungle Stalker (wildlife feline) sheet, idle, move, pounce wind-up, bite, pounce, claw, hit and death in 4 iso facings",
+  "image": "images/0894_2027-01-01_1306_jungle-stalker-preview.png",
+  "thumb": "thumbs/0894_2027-01-01_1306_jungle-stalker-preview.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 5854,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 106424,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
  }
 ]
