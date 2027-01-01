@@ -17622,6 +17622,24 @@
   "official": true
  },
  {
+  "number": 984,
+  "date": "2027-01-01",
+  "time": "13:35",
+  "caption": "WIP: lineup of 79 named unique weapons.",
+  "image": "images/0984_2027-01-01_1335_named-uniques-preview.png",
+  "thumb": "thumbs/0984_2027-01-01_1335_named-uniques-preview.webp",
+  "width": 320,
+  "height": 650,
+  "originalWidth": 1144,
+  "originalHeight": 2324,
+  "format": "PNG",
+  "bytes": 152341,
+  "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/lineups/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 976,
   "date": "2027-01-01",
   "time": "13:36",
