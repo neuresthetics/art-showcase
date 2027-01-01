@@ -17458,5 +17458,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 971,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP: Bloom unique weapons, 2 inventory icons with in-hand overlays.",
+  "image": "images/0971_2027-01-01_1334_bloom-preview.png",
+  "thumb": "thumbs/0971_2027-01-01_1334_bloom-preview.webp",
+  "width": 320,
+  "height": 567,
+  "originalWidth": 344,
+  "originalHeight": 610,
+  "format": "PNG",
+  "bytes": 31818,
+  "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/bloom/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
