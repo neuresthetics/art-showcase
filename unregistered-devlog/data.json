@@ -17332,5 +17332,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 964,
+  "date": "2027-01-01",
+  "time": "13:29",
+  "caption": "WIP proposed footing scene: characters on solid tiers wrapping a giant trunk, with rope and plank bridges",
+  "image": "images/0964_2027-01-01_1329_canopy-tiers-footing-scene.png",
+  "thumb": "thumbs/0964_2027-01-01_1329_canopy-tiers-footing-scene.webp",
+  "width": 320,
+  "height": 245,
+  "originalWidth": 2400,
+  "originalHeight": 1840,
+  "format": "PNG",
+  "bytes": 371051,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
