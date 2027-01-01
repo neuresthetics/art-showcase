@@ -14528,6 +14528,22 @@
   "copies": 0
  },
  {
+  "number": 918,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Jungle Boar sheet re-exported with more cell padding",
+  "image": "images/0918_2027-01-01_1310_jungle-boar-preview.png",
+  "thumb": "thumbs/0918_2027-01-01_1310_jungle-boar-preview.webp",
+  "width": 320,
+  "height": 62,
+  "originalWidth": 4606,
+  "originalHeight": 892,
+  "format": "PNG",
+  "bytes": 107187,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 909,
   "date": "2027-01-01",
   "time": "13:10",
