@@ -14510,5 +14510,21 @@
   "bytes": 250900,
   "collection": "unregistered_art_direction_game/mocks/sprites/weapons/assault_rifle/",
   "copies": 0
+ },
+ {
+  "number": 908,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP wide rope suspension bridges sheet with 2- and 3-tile decks, both orientations, unequal banks, weathered and broken variants.",
+  "image": "images/0908_2027-01-01_1310_river-wide-rope-sheet.png",
+  "thumb": "thumbs/0908_2027-01-01_1310_river-wide-rope-sheet.webp",
+  "width": 320,
+  "height": 233,
+  "originalWidth": 1780,
+  "originalHeight": 1296,
+  "format": "PNG",
+  "bytes": 181979,
+  "collection": "unregistered_art_direction_game/mocks/tiles/river/",
+  "copies": 0
  }
 ]
