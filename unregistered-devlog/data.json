@@ -18034,5 +18034,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1003,
+  "date": "2027-01-01",
+  "time": "13:45",
+  "caption": "WIP revised mech sprites: Rootwalk (2x2), distinct silhouette with idle, walk, fire, hit, destroyed and wreck frames and cockpit open in 4 iso facings",
+  "image": "images/1003_2027-01-01_1345_um-rootwalk-preview.png",
+  "thumb": "thumbs/1003_2027-01-01_1345_um-rootwalk-preview.webp",
+  "width": 320,
+  "height": 100,
+  "originalWidth": 4652,
+  "originalHeight": 1452,
+  "format": "PNG",
+  "bytes": 410649,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
