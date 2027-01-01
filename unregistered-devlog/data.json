@@ -17512,5 +17512,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 974,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP proposed grid-locked footing scene: three whole-cell tiers around a bark-wall trunk, root steps and a plank bridge",
+  "image": "images/0974_2027-01-01_1334_canopy-tiers-footing-scene.png",
+  "thumb": "thumbs/0974_2027-01-01_1334_canopy-tiers-footing-scene.webp",
+  "width": 320,
+  "height": 240,
+  "originalWidth": 2400,
+  "originalHeight": 1800,
+  "format": "PNG",
+  "bytes": 657022,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
