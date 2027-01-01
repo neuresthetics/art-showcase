@@ -14590,5 +14590,21 @@
   "bytes": 96473,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0
+ },
+ {
+  "number": 913,
+  "date": "2027-01-01",
+  "time": "13:11",
+  "caption": "WIP sprite sheet: dock workers and crane operators, neutral NPCs, idle and work loops, SE and mirrored SW",
+  "image": "images/0913_2027-01-01_1311_dock-workers-crane-operators.png",
+  "thumb": "thumbs/0913_2027-01-01_1311_dock-workers-crane-operators.webp",
+  "width": 320,
+  "height": 632,
+  "originalWidth": 2048,
+  "originalHeight": 4044,
+  "format": "PNG",
+  "bytes": 256722,
+  "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
+  "copies": 0
  }
 ]
