@@ -16774,5 +16774,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 933,
+  "date": "2027-01-01",
+  "time": "13:15",
+  "caption": "WIP: Heavy weapon sprites, 67 icons across quality grades, four-direction in-hand overlays and combat effects.",
+  "image": "images/0933_2027-01-01_1315_heavy-preview.png",
+  "thumb": "thumbs/0933_2027-01-01_1315_heavy-preview.webp",
+  "width": 320,
+  "height": 875,
+  "originalWidth": 1440,
+  "originalHeight": 3938,
+  "format": "PNG",
+  "bytes": 301465,
+  "collection": "unregistered_art_direction_game/mocks/sprites/weapons/heavy/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
