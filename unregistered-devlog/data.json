@@ -15894,6 +15894,24 @@
   "official": true
  },
  {
+  "number": 929,
+  "date": "2027-01-01",
+  "time": "12:49",
+  "caption": "WIP canopy vertical kit preview: stacked walkways, railings, supports, trunk platforms, rope bridges, ladders, stairs, hoists and stacked building pieces",
+  "image": "images/0929_2027-01-01_1249_canopy-vertical-preview.png",
+  "thumb": "thumbs/0929_2027-01-01_1249_canopy-vertical-preview.webp",
+  "width": 320,
+  "height": 454,
+  "originalWidth": 1800,
+  "originalHeight": 2552,
+  "format": "PNG",
+  "bytes": 304186,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_vertical/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 884,
   "date": "2027-01-01",
   "time": "12:51",
