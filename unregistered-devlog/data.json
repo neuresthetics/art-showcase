@@ -14560,6 +14560,22 @@
   "copies": 0
  },
  {
+  "number": 921,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Crawler Root Pod, dormant, countdown telegraph, hatch, hit and destroyed or withered, 4 iso facings",
+  "image": "images/0921_2027-01-01_1310_crawler-root-pod-preview.png",
+  "thumb": "thumbs/0921_2027-01-01_1310_crawler-root-pod-preview.webp",
+  "width": 320,
+  "height": 131,
+  "originalWidth": 2062,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 59243,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 909,
   "date": "2027-01-01",
   "time": "13:10",
