@@ -14702,5 +14702,21 @@
   "bytes": 228260,
   "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
   "copies": 0
+ },
+ {
+  "number": 920,
+  "date": "2027-01-01",
+  "time": "13:12",
+  "caption": "WIP 2x preview of wide plank, rope, metal and log bridges over 2- and 3-tile rivers, with 60 px characters for scale.",
+  "image": "images/0920_2027-01-01_1312_river-wide-bridges-preview.png",
+  "thumb": "thumbs/0920_2027-01-01_1312_river-wide-bridges-preview.webp",
+  "width": 320,
+  "height": 299,
+  "originalWidth": 1520,
+  "originalHeight": 1420,
+  "format": "PNG",
+  "bytes": 180409,
+  "collection": "unregistered_art_direction_game/mocks/tiles/river/",
+  "copies": 0
  }
 ]
