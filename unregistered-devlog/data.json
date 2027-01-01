@@ -17494,5 +17494,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 973,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP proposed grid overlay of the 12x12 canopy diorama: walkable cells tinted, trunk cells marked, every cell whole",
+  "image": "images/0973_2027-01-01_1334_canopy-fft-diorama-grid.png",
+  "thumb": "thumbs/0973_2027-01-01_1334_canopy-fft-diorama-grid.webp",
+  "width": 320,
+  "height": 239,
+  "originalWidth": 2200,
+  "originalHeight": 1640,
+  "format": "PNG",
+  "bytes": 61152,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
