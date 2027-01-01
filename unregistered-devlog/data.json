@@ -8868,5 +8868,15 @@
   "thumb": "thumbs/0887_2027-01-01_1251_river-water-animation.webp",
   "width": 320,
   "height": 88
+ },
+ {
+  "number": 888,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP: Shotgun-class weapon sprites, 72 icons across quality grades, four-direction in-hand overlays and combat effects.",
+  "image": "images/0888_2027-01-01_1305_shotgun-preview.png",
+  "thumb": "thumbs/0888_2027-01-01_1305_shotgun-preview.webp",
+  "width": 320,
+  "height": 708
  }
 ]
