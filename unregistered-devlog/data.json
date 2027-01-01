@@ -18250,5 +18250,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1015,
+  "date": "2027-01-01",
+  "time": "13:49",
+  "caption": "WIP proposed forest density presets with grid overlay: THICK mixed trunk sizes with more giants and tight spacing, THIN smaller trunks and wider gaps, root footing around trunk bases",
+  "image": "images/1015_2027-01-01_1349_canopy-forest-density-thick-thin-grid.png",
+  "thumb": "thumbs/1015_2027-01-01_1349_canopy-forest-density-thick-thin-grid.webp",
+  "width": 320,
+  "height": 137,
+  "originalWidth": 3680,
+  "originalHeight": 1580,
+  "format": "PNG",
+  "bytes": 122757,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
