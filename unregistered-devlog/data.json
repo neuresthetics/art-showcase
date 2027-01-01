@@ -16758,6 +16758,24 @@
   "official": true
  },
  {
+  "number": 941,
+  "date": "2027-01-01",
+  "time": "13:11",
+  "caption": "WIP creature sprites: Bloom-corrupted Grade 2 Crawler Brute, raised plates and branching growth, full animation set in 4 iso facings",
+  "image": "images/0941_2027-01-01_1311_crawler-brute-bloom-g2-preview.png",
+  "thumb": "thumbs/0941_2027-01-01_1311_crawler-brute-bloom-g2-preview.webp",
+  "width": 320,
+  "height": 58,
+  "originalWidth": 6430,
+  "originalHeight": 1164,
+  "format": "PNG",
+  "bytes": 229539,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 930,
   "date": "2027-01-01",
   "time": "13:11",
