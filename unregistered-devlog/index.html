@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Unregistered — devlog</title>
-<link rel="stylesheet" href="style.css?v=183218e1ef">
-<script src="gallery.js?v=e7b12ecb31" defer></script>
+<link rel="stylesheet" href="style.css?v=bdac345ece">
+<script src="gallery.js?v=362665a402" defer></script>
 </head>
 <body id="top">
 <aside class="banner" aria-label="Work in progress"><strong>Work in progress:</strong> This is a work-in-progress development record, not art standards or final assets; the design docs govern.</aside>
@@ -17,6 +17,11 @@
   <div class="controls">
     <label class="sr-only" for="filter">Filter by caption</label>
     <input id="filter" type="search" placeholder="Search captions" autocomplete="off">
+    <div class="categories" role="group" aria-label="Image category">
+      <button type="button" data-category="all" aria-pressed="true">All</button>
+      <button type="button" data-category="build_set" aria-pressed="false">Build set</button>
+      <button type="button" data-category="official" aria-pressed="false">Official</button>
+    </div>
     <div class="sort" role="group" aria-label="Sort order">
       <button type="button" id="newest" aria-pressed="true">Newest first</button>
       <button type="button" id="oldest" aria-pressed="false">Oldest first</button>

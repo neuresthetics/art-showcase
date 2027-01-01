@@ -4,6 +4,7 @@ $("full").addEventListener("load", fullRendering);
 let items = [];
 let visible = [];
 let newest = true;
+let category = "all";
 let current = 0;
 let opener = null;
 
@@ -47,7 +48,11 @@ function upgrade(img) {
 
 function render() {
   const terms = $("filter").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  visible = items.filter(item => terms.every(term => item.caption.toLowerCase().includes(term)));
+  visible = items.filter(item => (category === "all" || item[category] === true) &&
+    terms.every(term => item.caption.toLowerCase().includes(term)));
+  document.querySelectorAll("[data-category]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.category === category));
+  });
   if (newest) visible.reverse();
   $("newest").setAttribute("aria-pressed", String(newest));
   $("oldest").setAttribute("aria-pressed", String(!newest));
@@ -166,7 +171,8 @@ function show(index) {
     ["Format", item.format],
     ["File size", formatSize(item.bytes)],
     ["File", item.image.split("/").pop()],
-    ["Source collection", item.collection]
+    ["Source collection", item.collection],
+    ["Categories", [item.build_set ? "Build set" : "", item.official ? "Official" : ""].filter(Boolean).join(", ") || "Early concepts"]
   ];
   if (item.copies) details.push(["Duplicate copies", String(item.copies)]);
   const list = $("metadata");
@@ -188,6 +194,9 @@ function move(delta) {
   const next = current + delta;
   if (next >= 0 && next < visible.length) show(next);
 }
+document.querySelectorAll("[data-category]").forEach(button => {
+  button.addEventListener("click", () => { category = button.dataset.category; render(); });
+});
 $("newest").addEventListener("click", () => { newest = true; render(); });
 $("oldest").addEventListener("click", () => { newest = false; render(); });
 let timer;
