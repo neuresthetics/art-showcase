@@ -17314,5 +17314,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 963,
+  "date": "2027-01-01",
+  "time": "13:29",
+  "caption": "WIP proposed dusk town scene: three solid terrain tiers wrapping a giant trunk, with open-air bridges between trunks",
+  "image": "images/0963_2027-01-01_1329_canopy-tiers-town-dusk-scene.png",
+  "thumb": "thumbs/0963_2027-01-01_1329_canopy-tiers-town-dusk-scene.webp",
+  "width": 320,
+  "height": 240,
+  "originalWidth": 2400,
+  "originalHeight": 1800,
+  "format": "PNG",
+  "bytes": 818219,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
