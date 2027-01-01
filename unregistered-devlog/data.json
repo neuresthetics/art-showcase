@@ -18306,6 +18306,24 @@
   "official": true
  },
  {
+  "number": 1024,
+  "date": "2027-01-01",
+  "time": "13:46",
+  "caption": "WIP v2 creature sprite sheet: jungle stalker, reptile base with fungal growth, 4 iso facings",
+  "image": "images/1024_2027-01-01_1346_jungle-stalker-preview.png",
+  "thumb": "thumbs/1024_2027-01-01_1346_jungle-stalker-preview.webp",
+  "width": 320,
+  "height": 53,
+  "originalWidth": 4686,
+  "originalHeight": 780,
+  "format": "PNG",
+  "bytes": 114340,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1005,
   "date": "2027-01-01",
   "time": "13:46",
