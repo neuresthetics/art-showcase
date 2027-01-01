@@ -14560,6 +14560,22 @@
   "copies": 0
  },
  {
+  "number": 925,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Bloom-touched Grade 1 Crawler Runner, full animation set in 4 iso facings",
+  "image": "images/0925_2027-01-01_1310_crawler-runner-bloom-g1-preview.png",
+  "thumb": "thumbs/0925_2027-01-01_1310_crawler-runner-bloom-g1-preview.webp",
+  "width": 320,
+  "height": 61,
+  "originalWidth": 3694,
+  "originalHeight": 700,
+  "format": "PNG",
+  "bytes": 82464,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 919,
   "date": "2027-01-01",
   "time": "13:10",
