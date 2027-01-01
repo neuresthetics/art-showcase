@@ -17818,5 +17818,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 991,
+  "date": "2027-01-01",
+  "time": "13:40",
+  "caption": "WIP revised mech sprites: Quad-Walker Chassis (2x2), distinct silhouette with idle, walk, fire, hit, destroyed and wreck frames and cockpit open in 4 iso facings",
+  "image": "images/0991_2027-01-01_1340_quad-walker-chassis-preview.png",
+  "thumb": "thumbs/0991_2027-01-01_1340_quad-walker-chassis-preview.webp",
+  "width": 320,
+  "height": 114,
+  "originalWidth": 4076,
+  "originalHeight": 1452,
+  "format": "PNG",
+  "bytes": 265142,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
