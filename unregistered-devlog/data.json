@@ -18088,5 +18088,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1006,
+  "date": "2027-01-01",
+  "time": "13:46",
+  "caption": "WIP mech roster overview: six revised iteration chassis and six unique legendary mechs, labeled, with the hero sprite for scale",
+  "image": "images/1006_2027-01-01_1346_mech-roster-overview.png",
+  "thumb": "thumbs/1006_2027-01-01_1346_mech-roster-overview.webp",
+  "width": 320,
+  "height": 143,
+  "originalWidth": 1730,
+  "originalHeight": 775,
+  "format": "PNG",
+  "bytes": 118027,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
