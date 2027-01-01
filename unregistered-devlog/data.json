@@ -15926,7 +15926,7 @@
   "bytes": 255610,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -15944,7 +15944,7 @@
   "bytes": 201314,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -15962,7 +15962,7 @@
   "bytes": 194274,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -15980,7 +15980,7 @@
   "bytes": 37562,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16376,7 +16376,7 @@
   "bytes": 164380,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16430,7 +16430,7 @@
   "bytes": 181979,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16538,7 +16538,7 @@
   "bytes": 187717,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16574,7 +16574,7 @@
   "bytes": 164382,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16664,7 +16664,7 @@
   "bytes": 96473,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -16716,6 +16716,24 @@
   "originalHeight": 1084,
   "format": "PNG",
   "bytes": 159056,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 939,
+  "date": "2027-01-01",
+  "time": "13:11",
+  "caption": "WIP creature sprites: Bloom-corrupted Grade 2 Crawler Runner, raised plates and branching growth, full animation set in 4 iso facings",
+  "image": "images/0939_2027-01-01_1311_crawler-runner-bloom-g2-preview.png",
+  "thumb": "thumbs/0939_2027-01-01_1311_crawler-runner-bloom-g2-preview.webp",
+  "width": 320,
+  "height": 61,
+  "originalWidth": 3694,
+  "originalHeight": 700,
+  "format": "PNG",
+  "bytes": 85795,
   "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
   "copies": 0,
   "build_set": false,
@@ -16790,7 +16808,7 @@
   "bytes": 180409,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
