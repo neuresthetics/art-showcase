@@ -18052,5 +18052,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1004,
+  "date": "2027-01-01",
+  "time": "13:45",
+  "caption": "WIP revised mech sprites: Halcyon Regent (2x2), distinct silhouette with idle, walk, fire, hit, destroyed and wreck frames and cockpit open in 4 iso facings",
+  "image": "images/1004_2027-01-01_1345_um-halcyon-regent-preview.png",
+  "thumb": "thumbs/1004_2027-01-01_1345_um-halcyon-regent-preview.webp",
+  "width": 320,
+  "height": 89,
+  "originalWidth": 5228,
+  "originalHeight": 1452,
+  "format": "PNG",
+  "bytes": 354901,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
