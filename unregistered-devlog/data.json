@@ -14526,5 +14526,21 @@
   "bytes": 181979,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0
+ },
+ {
+  "number": 909,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP wide salvaged metal bridges sheet with 2- and 3-tile decks, both orientations, unequal banks, weathered and broken variants.",
+  "image": "images/0909_2027-01-01_1310_river-wide-metal-sheet.png",
+  "thumb": "thumbs/0909_2027-01-01_1310_river-wide-metal-sheet.webp",
+  "width": 320,
+  "height": 203,
+  "originalWidth": 1780,
+  "originalHeight": 1129,
+  "format": "PNG",
+  "bytes": 187717,
+  "collection": "unregistered_art_direction_game/mocks/tiles/river/",
+  "copies": 0
  }
 ]
