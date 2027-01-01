@@ -18466,5 +18466,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1027,
+  "date": "2027-01-01",
+  "time": "13:53",
+  "caption": "WIP proposed: dock town diorama, terrain only. Whole-cell cubic terrain with stone quay tiers, stair blocks, plank-deck piers on piling blocks, and a winding plank path over the water to an outlying fisher pocket",
+  "image": "images/1027_2027-01-01_1353_dock-town-terrain-only.png",
+  "thumb": "thumbs/1027_2027-01-01_1353_dock-town-terrain-only.webp",
+  "width": 320,
+  "height": 216,
+  "originalWidth": 3568,
+  "originalHeight": 2408,
+  "format": "PNG",
+  "bytes": 254366,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
