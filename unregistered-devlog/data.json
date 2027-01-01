@@ -17604,6 +17604,24 @@
   "official": true
  },
  {
+  "number": 982,
+  "date": "2027-01-01",
+  "time": "13:35",
+  "caption": "WIP: corrected Sidearm unique weapons preview, with the Rose Gallery icon fully inside its frame.",
+  "image": "images/0982_2027-01-01_1335_sidearm-preview.png",
+  "thumb": "thumbs/0982_2027-01-01_1335_sidearm-preview.webp",
+  "width": 320,
+  "height": 443,
+  "originalWidth": 984,
+  "originalHeight": 1362,
+  "format": "PNG",
+  "bytes": 104280,
+  "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/sidearm/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 976,
   "date": "2027-01-01",
   "time": "13:36",
