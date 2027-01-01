@@ -18270,6 +18270,24 @@
   "official": true
  },
  {
+  "number": 1017,
+  "date": "2027-01-01",
+  "time": "13:49",
+  "caption": "WIP proposed wide 44x32 canopy map, terrain plus props: modest core, scattered pockets of homes, winding stair-block paths, plank-deck walkways and bridge blocks, mixed trunk sizes",
+  "image": "images/1017_2027-01-01_1349_canopy-wide-terrain-props.png",
+  "thumb": "thumbs/1017_2027-01-01_1349_canopy-wide-terrain-props.webp",
+  "width": 320,
+  "height": 249,
+  "originalWidth": 2700,
+  "originalHeight": 2100,
+  "format": "PNG",
+  "bytes": 296640,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1015,
   "date": "2027-01-01",
   "time": "13:49",
