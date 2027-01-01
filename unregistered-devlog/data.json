@@ -16686,6 +16686,24 @@
   "official": true
  },
  {
+  "number": 935,
+  "date": "2027-01-01",
+  "time": "13:11",
+  "caption": "WIP creature sprites: Bloom-corrupted Grade 2 Crawler Stalker, raised plates and branching growth, full animation set in 4 iso facings",
+  "image": "images/0935_2027-01-01_1311_crawler-stalker-bloom-g2-preview.png",
+  "thumb": "thumbs/0935_2027-01-01_1311_crawler-stalker-bloom-g2-preview.webp",
+  "width": 320,
+  "height": 57,
+  "originalWidth": 6118,
+  "originalHeight": 1084,
+  "format": "PNG",
+  "bytes": 159056,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 930,
   "date": "2027-01-01",
   "time": "13:11",
