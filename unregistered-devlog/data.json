@@ -14734,5 +14734,21 @@
   "bytes": 180409,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0
+ },
+ {
+  "number": 922,
+  "date": "2027-01-01",
+  "time": "13:12",
+  "caption": "WIP: Sniper weapon sprites, 54 icons across quality grades, four-direction in-hand overlays and combat effects.",
+  "image": "images/0922_2027-01-01_1312_sniper-preview.png",
+  "thumb": "thumbs/0922_2027-01-01_1312_sniper-preview.webp",
+  "width": 320,
+  "height": 582,
+  "originalWidth": 1440,
+  "originalHeight": 2618,
+  "format": "PNG",
+  "bytes": 217021,
+  "collection": "unregistered_art_direction_game/mocks/sprites/weapons/sniper/",
+  "copies": 0
  }
 ]
