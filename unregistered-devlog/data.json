@@ -16972,5 +16972,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 944,
+  "date": "2027-01-01",
+  "time": "13:21",
+  "caption": "WIP: Blades - Spear weapon sprites, 18 icons across quality grades, four-direction in-hand overlays and combat effects.",
+  "image": "images/0944_2027-01-01_1321_spear-preview.png",
+  "thumb": "thumbs/0944_2027-01-01_1321_spear-preview.webp",
+  "width": 320,
+  "height": 593,
+  "originalWidth": 1440,
+  "originalHeight": 2670,
+  "format": "PNG",
+  "bytes": 184898,
+  "collection": "unregistered_art_direction_game/mocks/sprites/weapons/spear/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
