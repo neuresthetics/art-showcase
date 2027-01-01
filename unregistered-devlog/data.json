@@ -17926,5 +17926,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 997,
+  "date": "2027-01-01",
+  "time": "13:42",
+  "caption": "WIP revised mech sprites: Pre-war guardian mech (2x2), distinct silhouette with idle, walk, fire, hit, destroyed and wreck frames in 4 iso facings",
+  "image": "images/0997_2027-01-01_1342_prewar-guardian-mech-preview.png",
+  "thumb": "thumbs/0997_2027-01-01_1342_prewar-guardian-mech-preview.webp",
+  "width": 320,
+  "height": 106,
+  "originalWidth": 4364,
+  "originalHeight": 1452,
+  "format": "PNG",
+  "bytes": 281093,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
