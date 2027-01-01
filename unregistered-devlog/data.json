@@ -17350,5 +17350,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 965,
+  "date": "2027-01-01",
+  "time": "13:32",
+  "caption": "WIP: Shotgun-class unique weapons, 17 inventory icons with in-hand overlays.",
+  "image": "images/0965_2027-01-01_1332_shotgun-preview.png",
+  "thumb": "thumbs/0965_2027-01-01_1332_shotgun-preview.webp",
+  "width": 320,
+  "height": 443,
+  "originalWidth": 984,
+  "originalHeight": 1362,
+  "format": "PNG",
+  "bytes": 106219,
+  "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/shotgun/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
