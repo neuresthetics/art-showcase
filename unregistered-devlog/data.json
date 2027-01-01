@@ -14512,6 +14512,22 @@
   "copies": 0
  },
  {
+  "number": 923,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Crawler Runner sheet, idle, move, pounce telegraph, bite, leap, hit and death in 4 iso facings",
+  "image": "images/0923_2027-01-01_1310_crawler-runner-preview.png",
+  "thumb": "thumbs/0923_2027-01-01_1310_crawler-runner-preview.webp",
+  "width": 320,
+  "height": 61,
+  "originalWidth": 3694,
+  "originalHeight": 700,
+  "format": "PNG",
+  "bytes": 84875,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 908,
   "date": "2027-01-01",
   "time": "13:10",
