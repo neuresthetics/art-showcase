@@ -14494,5 +14494,21 @@
   "bytes": 164380,
   "collection": "unregistered_art_direction_game/mocks/tiles/river/",
   "copies": 0
+ },
+ {
+  "number": 907,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP: Assault Rifle weapon sprites, 72 icons across quality grades, four-direction in-hand overlays and combat effects.",
+  "image": "images/0907_2027-01-01_1310_assault-rifle-preview.png",
+  "thumb": "thumbs/0907_2027-01-01_1310_assault-rifle-preview.webp",
+  "width": 320,
+  "height": 708,
+  "originalWidth": 1440,
+  "originalHeight": 3188,
+  "format": "PNG",
+  "bytes": 250900,
+  "collection": "unregistered_art_direction_game/mocks/sprites/weapons/assault_rifle/",
+  "copies": 0
  }
 ]
