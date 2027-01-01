@@ -14416,6 +14416,22 @@
   "copies": 0
  },
  {
+  "number": 903,
+  "date": "2027-01-01",
+  "time": "13:07",
+  "caption": "WIP creature sprites: Bloom-touched Grade 1 Jungle Boar, full animation set in 4 iso facings",
+  "image": "images/0903_2027-01-01_1307_jungle-boar-bloom-g1-preview.png",
+  "thumb": "thumbs/0903_2027-01-01_1307_jungle-boar-bloom-g1-preview.webp",
+  "width": 320,
+  "height": 59,
+  "originalWidth": 4606,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 110452,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 901,
   "date": "2027-01-01",
   "time": "13:07",
