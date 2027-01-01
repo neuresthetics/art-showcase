@@ -17856,6 +17856,24 @@
   "official": true
  },
  {
+  "number": 994,
+  "date": "2027-01-01",
+  "time": "13:41",
+  "caption": "WIP proposed cubic canopy terrain tileset: stone, earth and root blocks, moss-topped variants, bark trunk column, plank-deck block, and stone, earth and plank stair blocks",
+  "image": "images/0994_2027-01-01_1341_canopy-cubic-tileset-preview.png",
+  "thumb": "thumbs/0994_2027-01-01_1341_canopy-cubic-tileset-preview.webp",
+  "width": 320,
+  "height": 151,
+  "originalWidth": 2160,
+  "originalHeight": 1020,
+  "format": "PNG",
+  "bytes": 28145,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 993,
   "date": "2027-01-01",
   "time": "13:41",
