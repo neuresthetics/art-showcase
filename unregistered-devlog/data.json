@@ -14606,5 +14606,21 @@
   "bytes": 256722,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0
+ },
+ {
+  "number": 914,
+  "date": "2027-01-01",
+  "time": "13:11",
+  "caption": "WIP sprite sheet: upper-tier town NPCs, lookout, pulley hoist operator and walkway vendor, idle and work loops, SE and mirrored SW",
+  "image": "images/0914_2027-01-01_1311_upper-tier-town-npcs.png",
+  "thumb": "thumbs/0914_2027-01-01_1311_upper-tier-town-npcs.webp",
+  "width": 320,
+  "height": 327,
+  "originalWidth": 2068,
+  "originalHeight": 2112,
+  "format": "PNG",
+  "bytes": 143651,
+  "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
+  "copies": 0
  }
 ]
