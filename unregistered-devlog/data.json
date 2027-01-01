@@ -16074,6 +16074,24 @@
   "official": true
  },
  {
+  "number": 940,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP 2x scene mock of characters among buttress roots at the foot of a giant trunk, with town walkways around it",
+  "image": "images/0940_2027-01-01_1305_giant-tree-footing-scene.png",
+  "thumb": "thumbs/0940_2027-01-01_1305_giant-tree-footing-scene.webp",
+  "width": 320,
+  "height": 229,
+  "originalWidth": 2400,
+  "originalHeight": 1720,
+  "format": "PNG",
+  "bytes": 208325,
+  "collection": "unregistered_art_direction_game/mocks/tiles/giant_tree_terrain/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 937,
   "date": "2027-01-01",
   "time": "13:05",
