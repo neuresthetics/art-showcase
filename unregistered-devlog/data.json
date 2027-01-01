@@ -14638,5 +14638,21 @@
   "bytes": 143651,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0
+ },
+ {
+  "number": 916,
+  "date": "2027-01-01",
+  "time": "13:12",
+  "caption": "WIP mech sprites: Halcyon military mech (2x2, enemy), idle, walk, fire, hit, destroyed, wreck and cockpit-open frames in 4 iso facings",
+  "image": "images/0916_2027-01-01_1312_halcyon-military-mech-preview.png",
+  "thumb": "thumbs/0916_2027-01-01_1312_halcyon-military-mech-preview.webp",
+  "width": 320,
+  "height": 105,
+  "originalWidth": 3628,
+  "originalHeight": 1196,
+  "format": "PNG",
+  "bytes": 228260,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0
  }
 ]
