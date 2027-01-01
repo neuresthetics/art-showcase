@@ -18000,6 +18000,24 @@
   "official": true
  },
  {
+  "number": 1009,
+  "date": "2027-01-01",
+  "time": "13:42",
+  "caption": "WIP v2 creature sprite sheet: crawler runner, reptile base with fungal growth, 4 iso facings",
+  "image": "images/1009_2027-01-01_1342_crawler-runner-preview.png",
+  "thumb": "thumbs/1009_2027-01-01_1342_crawler-runner-preview.webp",
+  "width": 320,
+  "height": 51,
+  "originalWidth": 5326,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 110791,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 999,
   "date": "2027-01-01",
   "time": "13:43",
