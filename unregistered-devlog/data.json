@@ -17602,5 +17602,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 979,
+  "date": "2027-01-01",
+  "time": "13:36",
+  "caption": "WIP villager roster: solid black silhouette lineup of 25 villagers with varied body types, ages and roles",
+  "image": "images/0979_2027-01-01_1336_villager-silhouette-lineup.png",
+  "thumb": "thumbs/0979_2027-01-01_1336_villager-silhouette-lineup.webp",
+  "width": 320,
+  "height": 73,
+  "originalWidth": 3784,
+  "originalHeight": 864,
+  "format": "PNG",
+  "bytes": 81560,
+  "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
