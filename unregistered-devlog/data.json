@@ -14240,6 +14240,22 @@
   "copies": 0
  },
  {
+  "number": 892,
+  "date": "2027-01-01",
+  "time": "13:06",
+  "caption": "WIP creature sprites: Crawler Stalker sheet, idle, move, lunge telegraph, claw, lunge, plant Root Pod, hit and death in 4 iso facings",
+  "image": "images/0892_2027-01-01_1306_crawler-stalker-preview.png",
+  "thumb": "thumbs/0892_2027-01-01_1306_crawler-stalker-preview.webp",
+  "width": 320,
+  "height": 59,
+  "originalWidth": 5326,
+  "originalHeight": 988,
+  "format": "PNG",
+  "bytes": 148504,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 891,
   "date": "2027-01-01",
   "time": "13:06",
