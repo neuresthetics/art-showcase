@@ -18090,6 +18090,24 @@
   "official": true
  },
  {
+  "number": 1007,
+  "date": "2027-01-01",
+  "time": "13:46",
+  "caption": "WIP v2 creature roster lineup at 1x next to a 60 px human: Bloom family redrawn as reptile bodies with fungal growth, plus proposed Spore Spitter, Burrower, Mycelial Node, Glider, Brood Matriarch and River Ambusher",
+  "image": "images/1007_2027-01-01_1346_roster-lineup.png",
+  "thumb": "thumbs/1007_2027-01-01_1346_roster-lineup.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 1596,
+  "originalHeight": 230,
+  "format": "PNG",
+  "bytes": 47821,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1006,
   "date": "2027-01-01",
   "time": "13:46",
