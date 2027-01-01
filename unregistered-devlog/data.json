@@ -17476,5 +17476,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 972,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP proposed FFT-style 12x12 canopy diorama: whole-cell bark trunk, stepped bark ledge, moss platform and thick root tiers, root steps and bridge planks",
+  "image": "images/0972_2027-01-01_1334_canopy-fft-diorama.png",
+  "thumb": "thumbs/0972_2027-01-01_1334_canopy-fft-diorama.webp",
+  "width": 320,
+  "height": 239,
+  "originalWidth": 2200,
+  "originalHeight": 1640,
+  "format": "PNG",
+  "bytes": 51612,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
