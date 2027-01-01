@@ -21508,5 +21508,41 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1196,
+  "date": "2027-01-01",
+  "time": "14:32",
+  "caption": "WIP silhouette check at 2x: Bloom roles side by side, form follows base animal and job. 0674 crawler line (hedgehog mite, dog runner, mantis stalker, gorilla brute), cobra spitter, mole-cricket burrower, flying-squirrel glider, crocodile swimmer, termite-mound node, seed-husk root pod, spider-scorpion matriarch",
+  "image": "images/1196_2027-01-01_1432_silhouette-check.png",
+  "thumb": "thumbs/1196_2027-01-01_1432_silhouette-check.webp",
+  "width": 320,
+  "height": 51,
+  "originalWidth": 3548,
+  "originalHeight": 570,
+  "format": "PNG",
+  "bytes": 46180,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1197,
+  "date": "2027-01-01",
+  "time": "14:33",
+  "caption": "WIP proposed: Marrow-7 exterior scale check, hull outline over the interior cell map, with crew and a 2x2 mech",
+  "image": "images/1197_2027-01-01_1433_marrow7-exterior-scale-check.png",
+  "thumb": "thumbs/1197_2027-01-01_1433_marrow7-exterior-scale-check.webp",
+  "width": 320,
+  "height": 193,
+  "originalWidth": 4552,
+  "originalHeight": 2752,
+  "format": "PNG",
+  "bytes": 216741,
+  "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
