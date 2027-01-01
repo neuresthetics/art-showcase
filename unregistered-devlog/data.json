@@ -14544,6 +14544,22 @@
   "copies": 0
  },
  {
+  "number": 915,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Crawler Stalker sheet re-exported with more cell padding so claws are not clipped",
+  "image": "images/0915_2027-01-01_1310_crawler-stalker-preview.png",
+  "thumb": "thumbs/0915_2027-01-01_1310_crawler-stalker-preview.webp",
+  "width": 320,
+  "height": 57,
+  "originalWidth": 6118,
+  "originalHeight": 1084,
+  "format": "PNG",
+  "bytes": 158477,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 910,
   "date": "2027-01-01",
   "time": "13:10",
