@@ -109,63 +109,35 @@ function layout() {
   const width = grid.getBoundingClientRect().width;
   lastWidth = width;
   const gap = window.innerWidth <= 700 ? 4 : 6;
-  let target;
-  if (width < 500) target = 210;
-  else if (width < 900) target = 310;
-  else if (width < 1500) target = 420;
-  else if (width < 2200) target = 480;
-  else target = 540;
-
-  const fragment = document.createDocumentFragment();
-  let row = [];
-  let sum = 0;
-  function rowHeight(total, count) {
-    return (width - gap * (count - 1)) / total;
-  }
-  function flush(height) {
-    const line = document.createElement("div");
-    line.className = "row";
-    for (const card of row) {
-      const w = Math.min(width, ratio(card.item) * height);
-      card.style.width = w.toFixed(2) + "px";
-      card.style.height = (w / ratio(card.item)).toFixed(2) + "px";
-      line.append(card);
-      updateRendering(card);
-      const img = card.querySelector("img");
-      if (img.dataset.visible === "true") upgrade(img);
-    }
-    fragment.append(line);
-    row = [];
-    sum = 0;
-  }
+  let columns;
+  if (width < 600) columns = 1;
+  else if (width < 1080) columns = 2;
+  else if (width < 1800) columns = 3;
+  else if (width < 2800) columns = 4;
+  else columns = 5;
+  const columnWidth = (width - gap * (columns - 1)) / columns;
+  const heights = Array(columns).fill(0);
   for (const card of cards) {
-    const r = ratio(card.item);
-    const nextHeight = rowHeight(sum + r, row.length + 1);
-    if (nextHeight <= target && row.length) {
-      const previousHeight = rowHeight(sum, row.length);
-      const currentScore = Math.abs(Math.log(Math.max(nextHeight, 1) / target));
-      const previousScore = Math.abs(Math.log(Math.max(previousHeight, 1) / target));
-      if (previousScore < currentScore && previousHeight <= target * 1.65) {
-        flush(previousHeight);
-        row = [card];
-        sum = r;
-        if (r * target >= width) flush(width / r);
-      } else {
-        row.push(card);
-        sum += r;
-        flush(nextHeight);
-      }
-    } else {
-      row.push(card);
-      sum += r;
-      if (nextHeight <= target) flush(nextHeight);
+    let column = 0;
+    for (let i = 1; i < columns; i++) {
+      if (heights[i] < heights[column] - .5) column = i;
     }
+    const height = columnWidth / ratio(card.item);
+    card.style.left = (column * (columnWidth + gap)).toFixed(2) + "px";
+    card.style.top = heights[column].toFixed(2) + "px";
+    card.style.width = columnWidth.toFixed(2) + "px";
+    card.style.height = height.toFixed(2) + "px";
+    heights[column] += height + gap;
+    updateRendering(card);
+    const img = card.querySelector("img");
+    if (img.dataset.visible === "true") upgrade(img);
   }
-  if (row.length) {
-    const height = rowHeight(sum, row.length);
-    flush(height <= target * 1.35 ? height : target);
+  grid.style.height = Math.max(0, Math.max(...heights) - gap).toFixed(2) + "px";
+  if (grid.childElementCount !== cards.length) {
+    const fragment = document.createDocumentFragment();
+    cards.forEach(card => fragment.append(card));
+    grid.replaceChildren(fragment);
   }
-  grid.replaceChildren(fragment);
 }
 
 function formatSize(bytes) {

@@ -14192,6 +14192,22 @@
   "copies": 0
  },
  {
+  "number": 897,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP 2x before and after comparison of a clean district and the same district with the grubby market core wear mix and grime decals.",
+  "image": "images/0897_2027-01-01_1305_grime-before-after.png",
+  "thumb": "thumbs/0897_2027-01-01_1305_grime-before-after.webp",
+  "width": 320,
+  "height": 124,
+  "originalWidth": 2744,
+  "originalHeight": 1060,
+  "format": "PNG",
+  "bytes": 140254,
+  "collection": "unregistered_art_direction_game/mocks/tiles/grime/",
+  "copies": 0
+ },
+ {
   "number": 888,
   "date": "2027-01-01",
   "time": "13:05",
@@ -14205,6 +14221,38 @@
   "format": "PNG",
   "bytes": 271200,
   "collection": "unregistered_art_direction_game/mocks/sprites/weapons/shotgun/",
+  "copies": 0
+ },
+ {
+  "number": 898,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP grime decals: dirt, mud, cracks, wood rot, moss, rust, oil, puddles, litter, graffiti, water stains, soot and weeds on ground and both isometric wall faces.",
+  "image": "images/0898_2027-01-01_1305_grime-decals-preview.png",
+  "thumb": "thumbs/0898_2027-01-01_1305_grime-decals-preview.webp",
+  "width": 320,
+  "height": 262,
+  "originalWidth": 2320,
+  "originalHeight": 1896,
+  "format": "PNG",
+  "bytes": 103072,
+  "collection": "unregistered_art_direction_game/mocks/tiles/grime/",
+  "copies": 0
+ },
+ {
+  "number": 899,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP additional worn and broken variants for Canopy Town ground, decking, cliffs, store walls, doors, windows and floors, shown beside the originals.",
+  "image": "images/0899_2027-01-01_1305_grime-base-variants-preview.png",
+  "thumb": "thumbs/0899_2027-01-01_1305_grime-base-variants-preview.webp",
+  "width": 320,
+  "height": 373,
+  "originalWidth": 1936,
+  "originalHeight": 2258,
+  "format": "PNG",
+  "bytes": 132883,
+  "collection": "unregistered_art_direction_game/mocks/tiles/grime/",
   "copies": 0
  },
  {
