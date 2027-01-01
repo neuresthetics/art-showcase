@@ -14432,6 +14432,22 @@
   "copies": 0
  },
  {
+  "number": 904,
+  "date": "2027-01-01",
+  "time": "13:07",
+  "caption": "WIP creature sprites: Bloom-touched Grade 1 Jungle Stalker, full animation set in 4 iso facings",
+  "image": "images/0904_2027-01-01_1307_jungle-stalker-bloom-g1-preview.png",
+  "thumb": "thumbs/0904_2027-01-01_1307_jungle-stalker-bloom-g1-preview.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 5854,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 112287,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 901,
   "date": "2027-01-01",
   "time": "13:07",
