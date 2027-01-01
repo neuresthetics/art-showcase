@@ -14256,6 +14256,22 @@
   "copies": 0
  },
  {
+  "number": 893,
+  "date": "2027-01-01",
+  "time": "13:06",
+  "caption": "WIP creature sprites: Jungle Boar sheet, idle, move, charge wind-up, gore, charge, hit and death in 4 iso facings",
+  "image": "images/0893_2027-01-01_1306_jungle-boar-preview.png",
+  "thumb": "thumbs/0893_2027-01-01_1306_jungle-boar-preview.webp",
+  "width": 320,
+  "height": 59,
+  "originalWidth": 4606,
+  "originalHeight": 844,
+  "format": "PNG",
+  "bytes": 105866,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 891,
   "date": "2027-01-01",
   "time": "13:06",
