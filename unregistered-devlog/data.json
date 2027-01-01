@@ -14672,6 +14672,22 @@
   "copies": 0
  },
  {
+  "number": 924,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP creature sprites: Crawler Brute (2x2) sheet, idle, move, smash telegraph, smash cover, area strike, hit and death in 4 iso facings",
+  "image": "images/0924_2027-01-01_1310_crawler-brute-preview.png",
+  "thumb": "thumbs/0924_2027-01-01_1310_crawler-brute-preview.webp",
+  "width": 320,
+  "height": 58,
+  "originalWidth": 6430,
+  "originalHeight": 1164,
+  "format": "PNG",
+  "bytes": 238124,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0
+ },
+ {
   "number": 912,
   "date": "2027-01-01",
   "time": "13:10",
