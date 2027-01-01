@@ -8888,5 +8888,15 @@
   "thumb": "thumbs/0889_2027-01-01_1305_ladder-stairs-crew.webp",
   "width": 320,
   "height": 528
+ },
+ {
+  "number": 890,
+  "date": "2027-01-01",
+  "time": "13:06",
+  "caption": "WIP creature sprites: Crawler Mite sheet, idle, move, bite telegraph, bite, hit and death in 4 iso facings",
+  "image": "images/0890_2027-01-01_1306_crawler-mite-preview.png",
+  "thumb": "thumbs/0890_2027-01-01_1306_crawler-mite-preview.webp",
+  "width": 320,
+  "height": 82
  }
 ]

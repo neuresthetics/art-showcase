@@ -5,37 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Unregistered — devlog</title>
-<link rel="stylesheet" href="style.css">
-<script src="gallery.js" defer></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="gallery.js?v=2" defer></script>
 </head>
 <body id="top">
 <aside class="banner" aria-label="Work in progress"><strong>Work in progress:</strong> This is a work-in-progress development record, not art standards or final assets; the design docs govern.</aside>
 <header>
-  <p class="eyebrow">Development record</p>
   <h1>Unregistered — devlog</h1>
-  <p class="lead">Sample and development images showing how the project evolved. All times are Pacific.</p>
 </header>
 <main>
   <div class="controls">
-    <div class="filter">
-      <label for="filter">Filter by caption</label>
-      <input id="filter" type="search" placeholder="Enter a keyword" autocomplete="off">
-    </div>
+    <label class="sr-only" for="filter">Filter by caption</label>
+    <input id="filter" type="search" placeholder="Search captions" autocomplete="off">
     <div class="sort" role="group" aria-label="Sort order">
       <button type="button" id="newest" aria-pressed="true">Newest first</button>
       <button type="button" id="oldest" aria-pressed="false">Oldest first</button>
     </div>
-    <p id="count" class="count" aria-live="polite"></p>
+    <p id="count" class="count sr-only" aria-live="polite"></p>
   </div>
   <div id="gallery"><noscript>Enable JavaScript to browse this gallery.</noscript></div>
 </main>
 <button type="button" id="totop" aria-label="Back to top" title="Back to top">↑</button>
 <dialog id="lightbox" aria-label="Enlarged image">
-  <div class="toolbar"><span id="position"></span><button type="button" id="close" aria-label="Close enlarged image">×</button></div>
-  <button type="button" class="prev" id="prev" aria-label="Previous image">‹</button>
-  <div class="stage"><img id="full" alt=""></div>
-  <button type="button" class="next" id="next" aria-label="Next image">›</button>
-  <p id="lightcap"><strong id="lightmeta"></strong><span id="lightcaption"></span></p>
+  <div class="lightbox-body">
+    <div class="viewer">
+      <div class="stage"><img id="full" alt=""></div>
+      <div class="viewer-nav">
+        <button type="button" id="prev">Previous</button>
+        <span id="position"></span>
+        <button type="button" id="next">Next</button>
+      </div>
+    </div>
+    <aside class="details" aria-label="Image details">
+      <div class="toolbar"><span>Image details</span><button type="button" id="close" aria-label="Close enlarged image">×</button></div>
+      <p id="lightcaption"></p>
+      <dl id="metadata"></dl>
+    </aside>
+  </div>
 </dialog>
 </body>
 </html>
