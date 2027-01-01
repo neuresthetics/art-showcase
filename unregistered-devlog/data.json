@@ -15984,6 +15984,24 @@
   "official": true
  },
  {
+  "number": 931,
+  "date": "2027-01-01",
+  "time": "12:56",
+  "caption": "WIP parallax backdrop layers for canopy town: soft dithered skies, distant and mid canopy, near vines, at dawn, day, dusk and night",
+  "image": "images/0931_2027-01-01_1256_backdrops-preview.png",
+  "thumb": "thumbs/0931_2027-01-01_1256_backdrops-preview.webp",
+  "width": 320,
+  "height": 754,
+  "originalWidth": 1320,
+  "originalHeight": 3110,
+  "format": "PNG",
+  "bytes": 439528,
+  "collection": "unregistered_art_direction_game/mocks/tiles/backdrops/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 897,
   "date": "2027-01-01",
   "time": "13:05",
