@@ -14574,5 +14574,21 @@
   "bytes": 251987,
   "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
   "copies": 0
+ },
+ {
+  "number": 912,
+  "date": "2027-01-01",
+  "time": "13:10",
+  "caption": "WIP wide bridge end pieces: ramps and steps for 2- and 3-tile decks between banks of unequal heights.",
+  "image": "images/0912_2027-01-01_1310_river-wide-ends-sheet.png",
+  "thumb": "thumbs/0912_2027-01-01_1310_river-wide-ends-sheet.webp",
+  "width": 320,
+  "height": 218,
+  "originalWidth": 1780,
+  "originalHeight": 1213,
+  "format": "PNG",
+  "bytes": 96473,
+  "collection": "unregistered_art_direction_game/mocks/tiles/river/",
+  "copies": 0
  }
 ]
