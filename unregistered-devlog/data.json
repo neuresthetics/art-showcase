@@ -17422,5 +17422,23 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 969,
+  "date": "2027-01-01",
+  "time": "13:34",
+  "caption": "WIP: Heavy unique weapons, 18 inventory icons with in-hand overlays.",
+  "image": "images/0969_2027-01-01_1334_heavy-preview.png",
+  "thumb": "thumbs/0969_2027-01-01_1334_heavy-preview.webp",
+  "width": 320,
+  "height": 606,
+  "originalWidth": 984,
+  "originalHeight": 1864,
+  "format": "PNG",
+  "bytes": 130100,
+  "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/heavy/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
