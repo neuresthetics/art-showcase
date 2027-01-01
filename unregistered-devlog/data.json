@@ -14462,5 +14462,21 @@
   "bytes": 223547,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0
+ },
+ {
+  "number": 905,
+  "date": "2027-01-01",
+  "time": "13:09",
+  "caption": "WIP mech sprites: Quad-Walker Chassis, four-legged piloted 2x2 walker, idle, walk, fire, hit, destroyed, wreck and cockpit-open frames in 4 iso facings",
+  "image": "images/0905_2027-01-01_1309_quad-walker-chassis-preview.png",
+  "thumb": "thumbs/0905_2027-01-01_1309_quad-walker-chassis-preview.webp",
+  "width": 320,
+  "height": 120,
+  "originalWidth": 3180,
+  "originalHeight": 1196,
+  "format": "PNG",
+  "bytes": 219915,
+  "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
+  "copies": 0
  }
 ]
