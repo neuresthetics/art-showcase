@@ -17856,6 +17856,24 @@
   "official": true
  },
  {
+  "number": 996,
+  "date": "2027-01-01",
+  "time": "13:41",
+  "caption": "WIP proposed cubic canopy town diorama: whole-cell stone and earth tiers, wide stair blocks, plank-deck ring around a sunken plaza, giant bark trunk columns, buildings and props on top",
+  "image": "images/0996_2027-01-01_1341_canopy-cubic-diorama.png",
+  "thumb": "thumbs/0996_2027-01-01_1341_canopy-cubic-diorama.webp",
+  "width": 320,
+  "height": 235,
+  "originalWidth": 3000,
+  "originalHeight": 2200,
+  "format": "PNG",
+  "bytes": 330478,
+  "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 994,
   "date": "2027-01-01",
   "time": "13:41",
