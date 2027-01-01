@@ -16074,6 +16074,24 @@
   "official": true
  },
  {
+  "number": 937,
+  "date": "2027-01-01",
+  "time": "13:05",
+  "caption": "WIP giant tree terrain footing kit: bark ground, root ridges, valleys, arches, ferns, edge blends and trunk wall sections",
+  "image": "images/0937_2027-01-01_1305_giant-tree-terrain-preview.png",
+  "thumb": "thumbs/0937_2027-01-01_1305_giant-tree-terrain-preview.webp",
+  "width": 320,
+  "height": 265,
+  "originalWidth": 1800,
+  "originalHeight": 1489,
+  "format": "PNG",
+  "bytes": 124388,
+  "collection": "unregistered_art_direction_game/mocks/tiles/giant_tree_terrain/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 934,
   "date": "2027-01-01",
   "time": "13:05",
