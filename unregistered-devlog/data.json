@@ -14468,7 +14468,7 @@
   "bytes": 169203,
   "collection": "unregistered_art_direction_game/mocks/tiles/jungle/",
   "copies": 0,
-  "build_set": true,
+  "build_set": false,
   "official": true
  },
  {
@@ -14828,7 +14828,7 @@
   "bytes": 646825,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_town/",
   "copies": 0,
-  "build_set": true,
+  "build_set": false,
   "official": true
  },
  {
@@ -17312,7 +17312,7 @@
   "bytes": 263770,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17330,7 +17330,7 @@
   "bytes": 818219,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17348,7 +17348,7 @@
   "bytes": 371051,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17366,7 +17366,7 @@
   "bytes": 106219,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/shotgun/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17384,7 +17384,7 @@
   "bytes": 47559,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/spear_heads/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17402,7 +17402,7 @@
   "bytes": 44809,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/spear_heads/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17420,7 +17420,7 @@
   "bytes": 168665,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/blades/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17438,7 +17438,7 @@
   "bytes": 119757,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/assault_rifle/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17456,7 +17456,7 @@
   "bytes": 115979,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/sniper/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17474,7 +17474,7 @@
   "bytes": 130100,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/heavy/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17528,7 +17528,7 @@
   "bytes": 51612,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17546,7 +17546,7 @@
   "bytes": 61152,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17564,7 +17564,7 @@
   "bytes": 657022,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17582,7 +17582,7 @@
   "bytes": 822599,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/grid_locked/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17600,7 +17600,7 @@
   "bytes": 179568,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/spear/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17618,7 +17618,7 @@
   "bytes": 104280,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/sidearm/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17636,7 +17636,7 @@
   "bytes": 152341,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/lineups/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17654,7 +17654,7 @@
   "bytes": 83916,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/lineups/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17672,7 +17672,7 @@
   "bytes": 45306,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/lineups/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17690,7 +17690,7 @@
   "bytes": 56749,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/lineups/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17726,7 +17726,7 @@
   "bytes": 37431,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/bloom/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17870,7 +17870,7 @@
   "bytes": 233716,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17888,7 +17888,7 @@
   "bytes": 348516,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17906,7 +17906,7 @@
   "bytes": 330478,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -17924,7 +17924,7 @@
   "bytes": 28145,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/cubic/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -18878,7 +18878,7 @@
   "bytes": 122757,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -18914,7 +18914,7 @@
   "bytes": 295423,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -18932,7 +18932,7 @@
   "bytes": 399299,
   "collection": "unregistered_art_direction_game/mocks/tiles/canopy_tiers/wide/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -18950,7 +18950,7 @@
   "bytes": 254366,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19004,7 +19004,7 @@
   "bytes": 428849,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19040,7 +19040,7 @@
   "bytes": 549824,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19058,7 +19058,7 @@
   "bytes": 559394,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19076,7 +19076,7 @@
   "bytes": 643279,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19094,7 +19094,7 @@
   "bytes": 735544,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19616,7 +19616,7 @@
   "bytes": 128928,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19634,7 +19634,7 @@
   "bytes": 102022,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19652,7 +19652,7 @@
   "bytes": 73539,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19670,7 +19670,7 @@
   "bytes": 105206,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19688,7 +19688,7 @@
   "bytes": 372734,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19706,7 +19706,7 @@
   "bytes": 33742,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19724,7 +19724,7 @@
   "bytes": 43471,
   "collection": "unregistered_art_direction_game/mocks/tiles/terrain_objects/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19742,7 +19742,7 @@
   "bytes": 519894,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19760,7 +19760,7 @@
   "bytes": 624293,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19778,7 +19778,7 @@
   "bytes": 75375,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19796,7 +19796,7 @@
   "bytes": 65442,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19868,7 +19868,7 @@
   "bytes": 693816,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19886,7 +19886,7 @@
   "bytes": 754879,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19904,7 +19904,7 @@
   "bytes": 844788,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19922,7 +19922,7 @@
   "bytes": 466959,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19940,7 +19940,7 @@
   "bytes": 649586,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19958,7 +19958,7 @@
   "bytes": 741704,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19976,7 +19976,7 @@
   "bytes": 2236492,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -19994,7 +19994,7 @@
   "bytes": 1496345,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20012,7 +20012,7 @@
   "bytes": 179095,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20030,7 +20030,7 @@
   "bytes": 200562,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20048,7 +20048,7 @@
   "bytes": 215118,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20066,7 +20066,7 @@
   "bytes": 120046,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20084,7 +20084,7 @@
   "bytes": 132351,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20102,7 +20102,7 @@
   "bytes": 159343,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20120,7 +20120,7 @@
   "bytes": 160694,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20138,7 +20138,7 @@
   "bytes": 175964,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20156,7 +20156,7 @@
   "bytes": 195870,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -20880,6 +20880,24 @@
   "official": true
  },
  {
+  "number": 1370,
+  "date": "2027-01-01",
+  "time": "14:17",
+  "caption": "Superseded WIP: earlier Spore King arena (18x18, no grid) showing him as a standalone colossal creature; replaced by the terrain arena, where the arena itself is his body",
+  "image": "images/1370_2027-01-01_1417_spore-king-arena.png",
+  "thumb": "thumbs/1370_2027-01-01_1417_spore-king-arena.webp",
+  "width": 320,
+  "height": 235,
+  "originalWidth": 1232,
+  "originalHeight": 906,
+  "format": "PNG",
+  "bytes": 39944,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1141,
   "date": "2027-01-01",
   "time": "14:17",
@@ -21240,6 +21258,24 @@
   "official": true
  },
  {
+  "number": 1371,
+  "date": "2027-01-01",
+  "time": "14:26",
+  "caption": "Superseded WIP: earlier revised roster lineup with the standalone Spore King; replaced by the terrain arena, where the arena itself is his body",
+  "image": "images/1371_2027-01-01_1426_roster-lineup-with-spore-king.png",
+  "thumb": "thumbs/1371_2027-01-01_1426_roster-lineup-with-spore-king.webp",
+  "width": 320,
+  "height": 45,
+  "originalWidth": 1650,
+  "originalHeight": 230,
+  "format": "PNG",
+  "bytes": 62563,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
   "number": 1190,
   "date": "2027-01-01",
   "time": "14:28",
@@ -21254,7 +21290,7 @@
   "bytes": 84295,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21272,7 +21308,7 @@
   "bytes": 50468,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21290,7 +21326,7 @@
   "bytes": 55011,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21308,7 +21344,7 @@
   "bytes": 159355,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21326,7 +21362,7 @@
   "bytes": 63044,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21344,7 +21380,7 @@
   "bytes": 167209,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21362,7 +21398,7 @@
   "bytes": 86503,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21380,7 +21416,7 @@
   "bytes": 54558,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21398,7 +21434,7 @@
   "bytes": 56912,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21416,7 +21452,7 @@
   "bytes": 87875,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21434,7 +21470,7 @@
   "bytes": 55425,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21452,7 +21488,7 @@
   "bytes": 58548,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21470,7 +21506,7 @@
   "bytes": 73668,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21488,7 +21524,7 @@
   "bytes": 41540,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21506,7 +21542,7 @@
   "bytes": 45387,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21560,7 +21596,7 @@
   "bytes": 374363,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21578,7 +21614,7 @@
   "bytes": 522477,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21596,7 +21632,7 @@
   "bytes": 624979,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21722,7 +21758,7 @@
   "bytes": 243225,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21740,7 +21776,7 @@
   "bytes": 334586,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21758,7 +21794,7 @@
   "bytes": 64260,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21776,7 +21812,7 @@
   "bytes": 62733,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21794,7 +21830,7 @@
   "bytes": 4942,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21812,7 +21848,7 @@
   "bytes": 164201,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21830,7 +21866,7 @@
   "bytes": 435756,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21848,7 +21884,7 @@
   "bytes": 142311,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21866,7 +21902,7 @@
   "bytes": 205450,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21884,7 +21920,7 @@
   "bytes": 3641,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21902,7 +21938,7 @@
   "bytes": 114550,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21920,7 +21956,7 @@
   "bytes": 10113,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21938,7 +21974,7 @@
   "bytes": 166303,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21956,7 +21992,7 @@
   "bytes": 113998,
   "collection": "mirror_cathedral_art75/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21974,7 +22010,7 @@
   "bytes": 204291,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -21992,7 +22028,7 @@
   "bytes": 256734,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22010,7 +22046,7 @@
   "bytes": 64065,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22028,7 +22064,7 @@
   "bytes": 60657,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22046,7 +22082,7 @@
   "bytes": 291916,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22064,7 +22100,7 @@
   "bytes": 314278,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22082,7 +22118,7 @@
   "bytes": 6108,
   "collection": "unregistered_art_direction_game/mocks/tiles/ship_interior/marrow7/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22100,7 +22136,7 @@
   "bytes": 1201388,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22118,7 +22154,7 @@
   "bytes": 1331679,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22136,7 +22172,7 @@
   "bytes": 1637289,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22154,7 +22190,7 @@
   "bytes": 1798843,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22172,7 +22208,7 @@
   "bytes": 1357198,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22190,7 +22226,7 @@
   "bytes": 1868242,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22208,7 +22244,7 @@
   "bytes": 1643147,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22226,7 +22262,7 @@
   "bytes": 1897613,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22244,7 +22280,7 @@
   "bytes": 449983,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22262,7 +22298,7 @@
   "bytes": 487754,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22334,7 +22370,7 @@
   "bytes": 111001,
   "collection": "unregistered_art_direction_game/mocks/tiles/lab/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22352,7 +22388,7 @@
   "bytes": 70281,
   "collection": "unregistered_art_direction_game/mocks/tiles/lab/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22370,7 +22406,7 @@
   "bytes": 74275,
   "collection": "unregistered_art_direction_game/mocks/tiles/lab/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22388,7 +22424,7 @@
   "bytes": 1581775,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22406,7 +22442,7 @@
   "bytes": 1539712,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22424,7 +22460,7 @@
   "bytes": 1519902,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22442,7 +22478,7 @@
   "bytes": 1574661,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22460,7 +22496,7 @@
   "bytes": 1570559,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22478,7 +22514,7 @@
   "bytes": 1424589,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22496,7 +22532,7 @@
   "bytes": 1121720,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22514,7 +22550,7 @@
   "bytes": 1415965,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22532,7 +22568,7 @@
   "bytes": 1375348,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22550,7 +22586,7 @@
   "bytes": 38678,
   "collection": "unregistered_art_direction_game/mocks/vfx_ui/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22568,7 +22604,7 @@
   "bytes": 212311,
   "collection": "unregistered_art_direction_game/mocks/vfx_ui/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22586,7 +22622,7 @@
   "bytes": 1208868,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22640,7 +22676,7 @@
   "bytes": 860782,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -22730,7 +22766,7 @@
   "bytes": 1585363,
   "collection": "unregistered_art_direction_game/mocks/portraits/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23180,7 +23216,7 @@
   "bytes": 213992,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23198,7 +23234,7 @@
   "bytes": 152933,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23216,7 +23252,7 @@
   "bytes": 48979,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23234,7 +23270,7 @@
   "bytes": 104543,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23252,7 +23288,7 @@
   "bytes": 255322,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23270,7 +23306,7 @@
   "bytes": 223760,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23288,7 +23324,7 @@
   "bytes": 138021,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23306,7 +23342,7 @@
   "bytes": 45069,
   "collection": "unregistered_art_direction_game/mocks/sprites/characters/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23324,7 +23360,7 @@
   "bytes": 36122,
   "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23342,7 +23378,7 @@
   "bytes": 48942,
   "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23360,7 +23396,7 @@
   "bytes": 402895,
   "collection": "unregistered_art_direction_game/mocks/sprites/mechs/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23378,7 +23414,7 @@
   "bytes": 64750,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/blades/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23396,7 +23432,7 @@
   "bytes": 37674,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/blades/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23414,7 +23450,7 @@
   "bytes": 328768,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/blades/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23432,7 +23468,7 @@
   "bytes": 17817,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/heavy/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23450,7 +23486,7 @@
   "bytes": 31431,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/heavy/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23468,7 +23504,7 @@
   "bytes": 53900,
   "collection": "unregistered_art_direction_game/mocks/sprites/unique_weapons/shotgun/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23486,7 +23522,7 @@
   "bytes": 157908,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23504,7 +23540,7 @@
   "bytes": 126175,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23522,7 +23558,7 @@
   "bytes": 146955,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23540,7 +23576,7 @@
   "bytes": 142346,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23558,7 +23594,7 @@
   "bytes": 149802,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23576,7 +23612,7 @@
   "bytes": 191994,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23594,7 +23630,7 @@
   "bytes": 96507,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23612,7 +23648,7 @@
   "bytes": 195499,
   "collection": "unregistered_art_direction_game/mocks/sprites/consistency_audit/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23630,7 +23666,7 @@
   "bytes": 2974263,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23648,7 +23684,7 @@
   "bytes": 94965,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23666,7 +23702,7 @@
   "bytes": 86859,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23684,7 +23720,7 @@
   "bytes": 81778,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23702,7 +23738,7 @@
   "bytes": 154143,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23720,7 +23756,7 @@
   "bytes": 99855,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23738,7 +23774,7 @@
   "bytes": 135505,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23756,7 +23792,7 @@
   "bytes": 166185,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23774,7 +23810,7 @@
   "bytes": 109452,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
   "copies": 0,
-  "build_set": false,
+  "build_set": true,
   "official": true
  },
  {
@@ -23791,6 +23827,2130 @@
   "format": "PNG",
   "bytes": 157541,
   "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1323,
+  "date": "2027-01-01",
+  "time": "15:14",
+  "caption": "WIP proposed: mountaintop berth with the Marrow-7 parked. The ship deck cells, a 26x12 hull side-on, are added over the drop where there was void. A 3-wide side connection joins the ship to the stone lip, and the flagstone trail from town stays two wide.",
+  "image": "images/1323_2027-01-01_1514_mountaintop-berth-ship-parked.png",
+  "thumb": "thumbs/1323_2027-01-01_1514_mountaintop-berth-ship-parked.webp",
+  "width": 320,
+  "height": 211,
+  "originalWidth": 5824,
+  "originalHeight": 3844,
+  "format": "PNG",
+  "bytes": 1276021,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1324,
+  "date": "2027-01-01",
+  "time": "15:14",
+  "caption": "WIP proposed: grid overlay of the mountaintop berth with the Marrow-7 parked. Cyan marks the ship deck cells and the 3-wide side connection added over the drop. The stone lip and the two-wide flagstone trail are permanent.",
+  "image": "images/1324_2027-01-01_1514_mountaintop-berth-grid-overlay.png",
+  "thumb": "thumbs/1324_2027-01-01_1514_mountaintop-berth-grid-overlay.webp",
+  "width": 320,
+  "height": 211,
+  "originalWidth": 5824,
+  "originalHeight": 3844,
+  "format": "PNG",
+  "bytes": 1495348,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1325,
+  "date": "2027-01-01",
+  "time": "15:14",
+  "caption": "WIP proposed: dock town side berth with the Marrow-7 parked over the water off the pier end. The ship deck cells are added where there was water. A 3-wide side connection joins the ship to the stone lip, and the flagstone trail stays two wide.",
+  "image": "images/1325_2027-01-01_1514_dock-berth-ship-parked.png",
+  "thumb": "thumbs/1325_2027-01-01_1514_dock-berth-ship-parked.webp",
+  "width": 320,
+  "height": 189,
+  "originalWidth": 6168,
+  "originalHeight": 3636,
+  "format": "PNG",
+  "bytes": 1011590,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1326,
+  "date": "2027-01-01",
+  "time": "15:14",
+  "caption": "WIP proposed: grid overlay of the dock side berth with the Marrow-7 parked over the water. The stone lip and the two-wide flagstone trail are permanent.",
+  "image": "images/1326_2027-01-01_1514_dock-berth-grid-overlay.png",
+  "thumb": "thumbs/1326_2027-01-01_1514_dock-berth-grid-overlay.webp",
+  "width": 320,
+  "height": 189,
+  "originalWidth": 6168,
+  "originalHeight": 3636,
+  "format": "PNG",
+  "bytes": 1373149,
+  "collection": "unregistered_art_direction_game/mocks/tiles/town_layouts/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1327,
+  "date": "2027-01-01",
+  "time": "15:15",
+  "caption": "WIP proposed: port basin region overview, plains, coast, road, stamps and demo encounters",
+  "image": "images/1327_2027-01-01_1515_port-basin-overview.png",
+  "thumb": "thumbs/1327_2027-01-01_1515_port-basin-overview.webp",
+  "width": 320,
+  "height": 262,
+  "originalWidth": 2268,
+  "originalHeight": 1856,
+  "format": "PNG",
+  "bytes": 130341,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1328,
+  "date": "2027-01-01",
+  "time": "15:15",
+  "caption": "WIP proposed: plains close-up, grass cubic blocks, sparse trees, 3-wide road, rise",
+  "image": "images/1328_2027-01-01_1515_port-basin-plains-closeup.png",
+  "thumb": "thumbs/1328_2027-01-01_1515_port-basin-plains-closeup.webp",
+  "width": 320,
+  "height": 244,
+  "originalWidth": 1200,
+  "originalHeight": 916,
+  "format": "PNG",
+  "bytes": 35238,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1329,
+  "date": "2027-01-01",
+  "time": "15:15",
+  "caption": "WIP proposed: farmstead location stamp",
+  "image": "images/1329_2027-01-01_1515_port-basin-stamp-farmstead.png",
+  "thumb": "thumbs/1329_2027-01-01_1515_port-basin-stamp-farmstead.webp",
+  "width": 320,
+  "height": 244,
+  "originalWidth": 1200,
+  "originalHeight": 916,
+  "format": "PNG",
+  "bytes": 37367,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1330,
+  "date": "2027-01-01",
+  "time": "15:15",
+  "caption": "WIP proposed: raider camp location stamp on a rise",
+  "image": "images/1330_2027-01-01_1515_port-basin-stamp-raider-camp.png",
+  "thumb": "thumbs/1330_2027-01-01_1515_port-basin-stamp-raider-camp.webp",
+  "width": 320,
+  "height": 244,
+  "originalWidth": 1200,
+  "originalHeight": 916,
+  "format": "PNG",
+  "bytes": 32450,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1331,
+  "date": "2027-01-01",
+  "time": "15:15",
+  "caption": "WIP proposed: Marrow-7 called in, low hover over plains, ramp down",
+  "image": "images/1331_2027-01-01_1515_port-basin-ship-hover.png",
+  "thumb": "thumbs/1331_2027-01-01_1515_port-basin-ship-hover.webp",
+  "width": 320,
+  "height": 223,
+  "originalWidth": 3600,
+  "originalHeight": 2504,
+  "format": "PNG",
+  "bytes": 140960,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1332,
+  "date": "2027-01-01",
+  "time": "15:20",
+  "caption": "WIP proposed: location stamp contact sheet, eight basin templates",
+  "image": "images/1332_2027-01-01_1520_location-stamps-contact-sheet.png",
+  "thumb": "thumbs/1332_2027-01-01_1520_location-stamps-contact-sheet.webp",
+  "width": 320,
+  "height": 127,
+  "originalWidth": 3120,
+  "originalHeight": 1238,
+  "format": "PNG",
+  "bytes": 111411,
+  "collection": "unregistered_art_direction_game/mocks/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1333,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: south farmstead, dressed",
+  "image": "images/1333_2027-01-01_1524_south-farmstead-dressed.png",
+  "thumb": "thumbs/1333_2027-01-01_1524_south-farmstead-dressed.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 158735,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1334,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: east farmstead, dressed",
+  "image": "images/1334_2027-01-01_1524_east-farmstead-dressed.png",
+  "thumb": "thumbs/1334_2027-01-01_1524_east-farmstead-dressed.webp",
+  "width": 320,
+  "height": 201,
+  "originalWidth": 2017,
+  "originalHeight": 1269,
+  "format": "PNG",
+  "bytes": 152155,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1335,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: waystation, dressed",
+  "image": "images/1335_2027-01-01_1524_waystation-dressed.png",
+  "thumb": "thumbs/1335_2027-01-01_1524_waystation-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 140793,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1336,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: crashed cargo, dressed",
+  "image": "images/1336_2027-01-01_1524_crashed-cargo-dressed.png",
+  "thumb": "thumbs/1336_2027-01-01_1524_crashed-cargo-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 121732,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1337,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: Compact ruins, dressed",
+  "image": "images/1337_2027-01-01_1524_compact-ruins-dressed.png",
+  "thumb": "thumbs/1337_2027-01-01_1524_compact-ruins-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 131894,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1338,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: ridge camp, dressed",
+  "image": "images/1338_2027-01-01_1524_ridge-camp-dressed.png",
+  "thumb": "thumbs/1338_2027-01-01_1524_ridge-camp-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 151852,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1339,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: raider camp, dressed",
+  "image": "images/1339_2027-01-01_1524_raider-camp-dressed.png",
+  "thumb": "thumbs/1339_2027-01-01_1524_raider-camp-dressed.webp",
+  "width": 320,
+  "height": 196,
+  "originalWidth": 1889,
+  "originalHeight": 1157,
+  "format": "PNG",
+  "bytes": 141892,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1340,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: crawler nest, dressed",
+  "image": "images/1340_2027-01-01_1524_crawler-nest-dressed.png",
+  "thumb": "thumbs/1340_2027-01-01_1524_crawler-nest-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 141338,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1341,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: giant-tree landmark, dressed",
+  "image": "images/1341_2027-01-01_1524_giant-tree-landmark-dressed.png",
+  "thumb": "thumbs/1341_2027-01-01_1524_giant-tree-landmark-dressed.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 1889,
+  "originalHeight": 1109,
+  "format": "PNG",
+  "bytes": 122187,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1342,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: wilderness dressing strip",
+  "image": "images/1342_2027-01-01_1524_wilderness-dressing-strip.png",
+  "thumb": "thumbs/1342_2027-01-01_1524_wilderness-dressing-strip.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 144782,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1343,
+  "date": "2027-01-01",
+  "time": "15:24",
+  "caption": "WIP proposed: terrain transition from plains to foothill rock",
+  "image": "images/1343_2027-01-01_1524_terrain-transition-plains-to-rock.png",
+  "thumb": "thumbs/1343_2027-01-01_1524_terrain-transition-plains-to-rock.webp",
+  "width": 320,
+  "height": 191,
+  "originalWidth": 1698,
+  "originalHeight": 1013,
+  "format": "PNG",
+  "bytes": 120528,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1344,
+  "date": "2027-01-01",
+  "time": "15:25",
+  "caption": "WIP proposed: Marrow-7 parked over a dense-forest ship-call anchor",
+  "image": "images/1344_2027-01-01_1525_marrow7-ship-call-anchor.png",
+  "thumb": "thumbs/1344_2027-01-01_1525_marrow7-ship-call-anchor.webp",
+  "width": 320,
+  "height": 223,
+  "originalWidth": 3600,
+  "originalHeight": 2504,
+  "format": "PNG",
+  "bytes": 162198,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1345,
+  "date": "2027-01-01",
+  "time": "15:26",
+  "caption": "WIP proposed: port basin overview with terrain transition, ship-call anchors, and east forest band",
+  "image": "images/1345_2027-01-01_1526_port-basin-overview-forest-band.png",
+  "thumb": "thumbs/1345_2027-01-01_1526_port-basin-overview-forest-band.webp",
+  "width": 320,
+  "height": 262,
+  "originalWidth": 2268,
+  "originalHeight": 1856,
+  "format": "PNG",
+  "bytes": 234159,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1346,
+  "date": "2027-01-01",
+  "time": "15:26",
+  "caption": "WIP proposed: east forest path with a ship-call anchor pocket",
+  "image": "images/1346_2027-01-01_1526_east-forest-path-anchor.png",
+  "thumb": "thumbs/1346_2027-01-01_1526_east-forest-path-anchor.webp",
+  "width": 320,
+  "height": 185,
+  "originalWidth": 2081,
+  "originalHeight": 1205,
+  "format": "PNG",
+  "bytes": 164538,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1347,
+  "date": "2027-01-01",
+  "time": "15:26",
+  "caption": "WIP proposed: forest hermit camp, dressed",
+  "image": "images/1347_2027-01-01_1526_forest-hermit-camp-dressed.png",
+  "thumb": "thumbs/1347_2027-01-01_1526_forest-hermit-camp-dressed.webp",
+  "width": 320,
+  "height": 207,
+  "originalWidth": 1889,
+  "originalHeight": 1221,
+  "format": "PNG",
+  "bytes": 163381,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1372,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler mite v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass; identical image also used for crawler_mite_grasslands",
+  "image": "images/1372_2027-01-01_1529_crawler-mite.png",
+  "thumb": "thumbs/1372_2027-01-01_1529_crawler-mite.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 59565,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 1,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1373,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler mite bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1373_2027-01-01_1529_crawler-mite-bloom-g1.png",
+  "thumb": "thumbs/1373_2027-01-01_1529_crawler-mite-bloom-g1.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 60433,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1374,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler mite bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1374_2027-01-01_1529_crawler-mite-bloom-g2.png",
+  "thumb": "thumbs/1374_2027-01-01_1529_crawler-mite-bloom-g2.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 60369,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1375,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler runner v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1375_2027-01-01_1529_crawler-runner.png",
+  "thumb": "thumbs/1375_2027-01-01_1529_crawler-runner.webp",
+  "width": 320,
+  "height": 53,
+  "originalWidth": 2560,
+  "originalHeight": 424,
+  "format": "PNG",
+  "bytes": 100389,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1376,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler runner bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1376_2027-01-01_1529_crawler-runner-bloom-g1.png",
+  "thumb": "thumbs/1376_2027-01-01_1529_crawler-runner-bloom-g1.webp",
+  "width": 320,
+  "height": 53,
+  "originalWidth": 2560,
+  "originalHeight": 424,
+  "format": "PNG",
+  "bytes": 98471,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1377,
+  "date": "2027-01-01",
+  "time": "15:29",
+  "caption": "WIP: crawler runner bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1377_2027-01-01_1529_crawler-runner-bloom-g2.png",
+  "thumb": "thumbs/1377_2027-01-01_1529_crawler-runner-bloom-g2.webp",
+  "width": 320,
+  "height": 53,
+  "originalWidth": 2560,
+  "originalHeight": 424,
+  "format": "PNG",
+  "bytes": 104354,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1378,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler stalker v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass; identical image also used for crawler_stalker_grasslands",
+  "image": "images/1378_2027-01-01_1530_crawler-stalker.png",
+  "thumb": "thumbs/1378_2027-01-01_1530_crawler-stalker.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 298397,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 1,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1379,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler stalker bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1379_2027-01-01_1530_crawler-stalker-bloom-g1.png",
+  "thumb": "thumbs/1379_2027-01-01_1530_crawler-stalker-bloom-g1.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 301957,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1380,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler stalker bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1380_2027-01-01_1530_crawler-stalker-bloom-g2.png",
+  "thumb": "thumbs/1380_2027-01-01_1530_crawler-stalker-bloom-g2.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 308538,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1381,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler brute v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1381_2027-01-01_1530_crawler-brute.png",
+  "thumb": "thumbs/1381_2027-01-01_1530_crawler-brute.webp",
+  "width": 320,
+  "height": 56,
+  "originalWidth": 4048,
+  "originalHeight": 712,
+  "format": "PNG",
+  "bytes": 369904,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1382,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler brute bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1382_2027-01-01_1530_crawler-brute-bloom-g1.png",
+  "thumb": "thumbs/1382_2027-01-01_1530_crawler-brute-bloom-g1.webp",
+  "width": 320,
+  "height": 56,
+  "originalWidth": 4048,
+  "originalHeight": 712,
+  "format": "PNG",
+  "bytes": 367693,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1383,
+  "date": "2027-01-01",
+  "time": "15:30",
+  "caption": "WIP: crawler brute bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1383_2027-01-01_1530_crawler-brute-bloom-g2.png",
+  "thumb": "thumbs/1383_2027-01-01_1530_crawler-brute-bloom-g2.webp",
+  "width": 320,
+  "height": 56,
+  "originalWidth": 4048,
+  "originalHeight": 712,
+  "format": "PNG",
+  "bytes": 366702,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1384,
+  "date": "2027-01-01",
+  "time": "15:31",
+  "caption": "WIP: crawler brute boss v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1384_2027-01-01_1531_crawler-brute-boss.png",
+  "thumb": "thumbs/1384_2027-01-01_1531_crawler-brute-boss.webp",
+  "width": 320,
+  "height": 70,
+  "originalWidth": 4840,
+  "originalHeight": 1064,
+  "format": "PNG",
+  "bytes": 571913,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1385,
+  "date": "2027-01-01",
+  "time": "15:31",
+  "caption": "WIP: crawler brute boss bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1385_2027-01-01_1531_crawler-brute-boss-bloom-g1.png",
+  "thumb": "thumbs/1385_2027-01-01_1531_crawler-brute-boss-bloom-g1.webp",
+  "width": 320,
+  "height": 70,
+  "originalWidth": 4840,
+  "originalHeight": 1064,
+  "format": "PNG",
+  "bytes": 576140,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1386,
+  "date": "2027-01-01",
+  "time": "15:31",
+  "caption": "WIP: crawler brute boss bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1386_2027-01-01_1531_crawler-brute-boss-bloom-g2.png",
+  "thumb": "thumbs/1386_2027-01-01_1531_crawler-brute-boss-bloom-g2.webp",
+  "width": 320,
+  "height": 70,
+  "originalWidth": 4840,
+  "originalHeight": 1064,
+  "format": "PNG",
+  "bytes": 579399,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1387,
+  "date": "2027-01-01",
+  "time": "15:31",
+  "caption": "WIP: crawler root pod v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1387_2027-01-01_1531_crawler-root-pod.png",
+  "thumb": "thumbs/1387_2027-01-01_1531_crawler-root-pod.webp",
+  "width": 320,
+  "height": 104,
+  "originalWidth": 1260,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 60755,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1388,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: crawler root pod bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1388_2027-01-01_1532_crawler-root-pod-bloom-g1.png",
+  "thumb": "thumbs/1388_2027-01-01_1532_crawler-root-pod-bloom-g1.webp",
+  "width": 320,
+  "height": 104,
+  "originalWidth": 1260,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 64860,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1389,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: crawler root pod bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1389_2027-01-01_1532_crawler-root-pod-bloom-g2.png",
+  "thumb": "thumbs/1389_2027-01-01_1532_crawler-root-pod-bloom-g2.webp",
+  "width": 320,
+  "height": 104,
+  "originalWidth": 1260,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 69421,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1390,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom spore spitter v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1390_2027-01-01_1532_bloom-spore-spitter.png",
+  "thumb": "thumbs/1390_2027-01-01_1532_bloom-spore-spitter.webp",
+  "width": 320,
+  "height": 54,
+  "originalWidth": 2840,
+  "originalHeight": 480,
+  "format": "PNG",
+  "bytes": 100229,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1391,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom spore spitter bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1391_2027-01-01_1532_bloom-spore-spitter-bloom-g1.png",
+  "thumb": "thumbs/1391_2027-01-01_1532_bloom-spore-spitter-bloom-g1.webp",
+  "width": 320,
+  "height": 54,
+  "originalWidth": 2840,
+  "originalHeight": 480,
+  "format": "PNG",
+  "bytes": 101843,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1392,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom spore spitter bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1392_2027-01-01_1532_bloom-spore-spitter-bloom-g2.png",
+  "thumb": "thumbs/1392_2027-01-01_1532_bloom-spore-spitter-bloom-g2.webp",
+  "width": 320,
+  "height": 54,
+  "originalWidth": 2840,
+  "originalHeight": 480,
+  "format": "PNG",
+  "bytes": 97463,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1393,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom burrower v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1393_2027-01-01_1532_bloom-burrower.png",
+  "thumb": "thumbs/1393_2027-01-01_1532_bloom-burrower.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 2816,
+  "originalHeight": 376,
+  "format": "PNG",
+  "bytes": 89034,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1394,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom burrower bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1394_2027-01-01_1532_bloom-burrower-bloom-g1.png",
+  "thumb": "thumbs/1394_2027-01-01_1532_bloom-burrower-bloom-g1.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 2816,
+  "originalHeight": 376,
+  "format": "PNG",
+  "bytes": 92778,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1395,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom burrower bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1395_2027-01-01_1532_bloom-burrower-bloom-g2.png",
+  "thumb": "thumbs/1395_2027-01-01_1532_bloom-burrower-bloom-g2.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 2816,
+  "originalHeight": 376,
+  "format": "PNG",
+  "bytes": 84604,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1396,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom mycelial node v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1396_2027-01-01_1532_bloom-mycelial-node.png",
+  "thumb": "thumbs/1396_2027-01-01_1532_bloom-mycelial-node.webp",
+  "width": 320,
+  "height": 101,
+  "originalWidth": 1120,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 37022,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1397,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom mycelial node bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1397_2027-01-01_1532_bloom-mycelial-node-bloom-g1.png",
+  "thumb": "thumbs/1397_2027-01-01_1532_bloom-mycelial-node-bloom-g1.webp",
+  "width": 320,
+  "height": 101,
+  "originalWidth": 1120,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 37765,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1398,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom mycelial node bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1398_2027-01-01_1532_bloom-mycelial-node-bloom-g2.png",
+  "thumb": "thumbs/1398_2027-01-01_1532_bloom-mycelial-node-bloom-g2.webp",
+  "width": 320,
+  "height": 101,
+  "originalWidth": 1120,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 40188,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1399,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom glider v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1399_2027-01-01_1532_bloom-glider.png",
+  "thumb": "thumbs/1399_2027-01-01_1532_bloom-glider.webp",
+  "width": 320,
+  "height": 78,
+  "originalWidth": 2242,
+  "originalHeight": 544,
+  "format": "PNG",
+  "bytes": 125246,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1400,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom glider bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1400_2027-01-01_1532_bloom-glider-bloom-g1.png",
+  "thumb": "thumbs/1400_2027-01-01_1532_bloom-glider-bloom-g1.webp",
+  "width": 320,
+  "height": 78,
+  "originalWidth": 2242,
+  "originalHeight": 544,
+  "format": "PNG",
+  "bytes": 129262,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1401,
+  "date": "2027-01-01",
+  "time": "15:32",
+  "caption": "WIP: bloom glider bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1401_2027-01-01_1532_bloom-glider-bloom-g2.png",
+  "thumb": "thumbs/1401_2027-01-01_1532_bloom-glider-bloom-g2.webp",
+  "width": 320,
+  "height": 78,
+  "originalWidth": 2242,
+  "originalHeight": 544,
+  "format": "PNG",
+  "bytes": 125065,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1402,
+  "date": "2027-01-01",
+  "time": "15:33",
+  "caption": "WIP: bloom brood matriarch v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1402_2027-01-01_1533_bloom-brood-matriarch.png",
+  "thumb": "thumbs/1402_2027-01-01_1533_bloom-brood-matriarch.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 6250,
+  "originalHeight": 840,
+  "format": "PNG",
+  "bytes": 396517,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1403,
+  "date": "2027-01-01",
+  "time": "15:33",
+  "caption": "WIP: bloom brood matriarch bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1403_2027-01-01_1533_bloom-brood-matriarch-bloom-g1.png",
+  "thumb": "thumbs/1403_2027-01-01_1533_bloom-brood-matriarch-bloom-g1.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 6250,
+  "originalHeight": 840,
+  "format": "PNG",
+  "bytes": 401357,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1404,
+  "date": "2027-01-01",
+  "time": "15:33",
+  "caption": "WIP: bloom brood matriarch bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1404_2027-01-01_1533_bloom-brood-matriarch-bloom-g2.png",
+  "thumb": "thumbs/1404_2027-01-01_1533_bloom-brood-matriarch-bloom-g2.webp",
+  "width": 320,
+  "height": 43,
+  "originalWidth": 6250,
+  "originalHeight": 840,
+  "format": "PNG",
+  "bytes": 391710,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1405,
+  "date": "2027-01-01",
+  "time": "15:33",
+  "caption": "WIP: bloom river ambusher v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1405_2027-01-01_1533_bloom-river-ambusher.png",
+  "thumb": "thumbs/1405_2027-01-01_1533_bloom-river-ambusher.webp",
+  "width": 320,
+  "height": 22,
+  "originalWidth": 6006,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 119664,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1406,
+  "date": "2027-01-01",
+  "time": "15:33",
+  "caption": "WIP: bloom river ambusher bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1406_2027-01-01_1533_bloom-river-ambusher-bloom-g1.png",
+  "thumb": "thumbs/1406_2027-01-01_1533_bloom-river-ambusher-bloom-g1.webp",
+  "width": 320,
+  "height": 22,
+  "originalWidth": 6006,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 122329,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1349,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: south farmstead, dressed revision",
+  "image": "images/1349_2027-01-01_1534_south-farmstead-dense.png",
+  "thumb": "thumbs/1349_2027-01-01_1534_south-farmstead-dense.webp",
+  "width": 320,
+  "height": 185,
+  "originalWidth": 2145,
+  "originalHeight": 1237,
+  "format": "PNG",
+  "bytes": 203006,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1350,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: east farmstead, dressed revision",
+  "image": "images/1350_2027-01-01_1534_east-farmstead-dense.png",
+  "thumb": "thumbs/1350_2027-01-01_1534_east-farmstead-dense.webp",
+  "width": 320,
+  "height": 195,
+  "originalWidth": 2145,
+  "originalHeight": 1307,
+  "format": "PNG",
+  "bytes": 186451,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1351,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: waystation, dressed revision",
+  "image": "images/1351_2027-01-01_1534_waystation-dense.png",
+  "thumb": "thumbs/1351_2027-01-01_1534_waystation-dense.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 163239,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1352,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: crashed cargo, dressed revision",
+  "image": "images/1352_2027-01-01_1534_crashed-cargo-dense.png",
+  "thumb": "thumbs/1352_2027-01-01_1534_crashed-cargo-dense.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 143097,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1353,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: Compact ruins, dressed revision",
+  "image": "images/1353_2027-01-01_1534_ruins-dense.png",
+  "thumb": "thumbs/1353_2027-01-01_1534_ruins-dense.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 157077,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1354,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: ridge camp, dressed revision",
+  "image": "images/1354_2027-01-01_1534_ridge-camp-dense.png",
+  "thumb": "thumbs/1354_2027-01-01_1534_ridge-camp-dense.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 172745,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1355,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: raider camp, dressed revision",
+  "image": "images/1355_2027-01-01_1534_raider-camp-dense.png",
+  "thumb": "thumbs/1355_2027-01-01_1534_raider-camp-dense.webp",
+  "width": 320,
+  "height": 193,
+  "originalWidth": 2017,
+  "originalHeight": 1218,
+  "format": "PNG",
+  "bytes": 163912,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1356,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: crawler nest, dressed revision",
+  "image": "images/1356_2027-01-01_1534_crawler-nest-dense.png",
+  "thumb": "thumbs/1356_2027-01-01_1534_crawler-nest-dense.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 168585,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1357,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: giant-tree landmark, dressed revision",
+  "image": "images/1357_2027-01-01_1534_giant-tree-trunks.png",
+  "thumb": "thumbs/1357_2027-01-01_1534_giant-tree-trunks.webp",
+  "width": 320,
+  "height": 186,
+  "originalWidth": 2017,
+  "originalHeight": 1173,
+  "format": "PNG",
+  "bytes": 138495,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1358,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: wilderness dressing strip, revision",
+  "image": "images/1358_2027-01-01_1534_wilderness-strip-trunks.png",
+  "thumb": "thumbs/1358_2027-01-01_1534_wilderness-strip-trunks.webp",
+  "width": 320,
+  "height": 185,
+  "originalWidth": 2145,
+  "originalHeight": 1237,
+  "format": "PNG",
+  "bytes": 163077,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1359,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: forest hermit camp, dressed revision",
+  "image": "images/1359_2027-01-01_1534_forest-hermit-camp-trunks.png",
+  "thumb": "thumbs/1359_2027-01-01_1534_forest-hermit-camp-trunks.webp",
+  "width": 320,
+  "height": 202,
+  "originalWidth": 2017,
+  "originalHeight": 1274,
+  "format": "PNG",
+  "bytes": 221239,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1361,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: port basin overview, forest band shown as canopy crowns",
+  "image": "images/1361_2027-01-01_1534_overview-forest-canopy.png",
+  "thumb": "thumbs/1361_2027-01-01_1534_overview-forest-canopy.webp",
+  "width": 320,
+  "height": 262,
+  "originalWidth": 2268,
+  "originalHeight": 1856,
+  "format": "PNG",
+  "bytes": 244288,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 1,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1407,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: bloom river ambusher bloom g2 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1407_2027-01-01_1534_bloom-river-ambusher-bloom-g2.png",
+  "thumb": "thumbs/1407_2027-01-01_1534_bloom-river-ambusher-bloom-g2.webp",
+  "width": 320,
+  "height": 22,
+  "originalWidth": 6006,
+  "originalHeight": 408,
+  "format": "PNG",
+  "bytes": 114486,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1408,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: jungle boar v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1408_2027-01-01_1534_jungle-boar.png",
+  "thumb": "thumbs/1408_2027-01-01_1534_jungle-boar.webp",
+  "width": 320,
+  "height": 59,
+  "originalWidth": 1748,
+  "originalHeight": 320,
+  "format": "PNG",
+  "bytes": 82293,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1409,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: jungle boar bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1409_2027-01-01_1534_jungle-boar-bloom-g1.png",
+  "thumb": "thumbs/1409_2027-01-01_1534_jungle-boar-bloom-g1.webp",
+  "width": 320,
+  "height": 59,
+  "originalWidth": 1748,
+  "originalHeight": 320,
+  "format": "PNG",
+  "bytes": 90835,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1348,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: east forest path with a ship-call anchor pocket, narrow trunks revision",
+  "image": "images/1348_2027-01-01_1534_forest-path-anchor-trunks.png",
+  "thumb": "thumbs/1348_2027-01-01_1534_forest-path-anchor-trunks.webp",
+  "width": 320,
+  "height": 185,
+  "originalWidth": 2145,
+  "originalHeight": 1241,
+  "format": "PNG",
+  "bytes": 202480,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1360,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: Marrow-7 parked over a dense-forest ship-call anchor, narrow trunks",
+  "image": "images/1360_2027-01-01_1534_ship-anchor-forest-trunks.png",
+  "thumb": "thumbs/1360_2027-01-01_1534_ship-anchor-forest-trunks.webp",
+  "width": 320,
+  "height": 223,
+  "originalWidth": 3600,
+  "originalHeight": 2504,
+  "format": "PNG",
+  "bytes": 210807,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 2,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1410,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: jungle stalker v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1410_2027-01-01_1534_jungle-stalker.png",
+  "thumb": "thumbs/1410_2027-01-01_1534_jungle-stalker.webp",
+  "width": 320,
+  "height": 49,
+  "originalWidth": 2320,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 94233,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1411,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: jungle stalker bloom g1 v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1411_2027-01-01_1534_jungle-stalker-bloom-g1.png",
+  "thumb": "thumbs/1411_2027-01-01_1534_jungle-stalker-bloom-g1.webp",
+  "width": 320,
+  "height": 49,
+  "originalWidth": 2320,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 103772,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1412,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP: lumen lab bioform v4 animal-form creature sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1412_2027-01-01_1534_lumen-lab-bioform.png",
+  "thumb": "thumbs/1412_2027-01-01_1534_lumen-lab-bioform.webp",
+  "width": 320,
+  "height": 71,
+  "originalWidth": 1596,
+  "originalHeight": 352,
+  "format": "PNG",
+  "bytes": 74255,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1413,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: crawler runner super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1413_2027-01-01_1534_crawler-runner-super.png",
+  "thumb": "thumbs/1413_2027-01-01_1534_crawler-runner-super.webp",
+  "width": 320,
+  "height": 55,
+  "originalWidth": 3360,
+  "originalHeight": 576,
+  "format": "PNG",
+  "bytes": 170187,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1414,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: crawler stalker super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1414_2027-01-01_1534_crawler-stalker-super.png",
+  "thumb": "thumbs/1414_2027-01-01_1534_crawler-stalker-super.webp",
+  "width": 320,
+  "height": 42,
+  "originalWidth": 5244,
+  "originalHeight": 688,
+  "format": "PNG",
+  "bytes": 471283,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1415,
+  "date": "2027-01-01",
+  "time": "15:34",
+  "caption": "WIP proposed: crawler brute super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1415_2027-01-01_1534_crawler-brute-super.png",
+  "thumb": "thumbs/1415_2027-01-01_1534_crawler-brute-super.webp",
+  "width": 320,
+  "height": 57,
+  "originalWidth": 5236,
+  "originalHeight": 928,
+  "format": "PNG",
+  "bytes": 498989,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1416,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: crawler brute boss super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1416_2027-01-01_1535_crawler-brute-boss-super.png",
+  "thumb": "thumbs/1416_2027-01-01_1535_crawler-brute-boss-super.webp",
+  "width": 320,
+  "height": 67,
+  "originalWidth": 6226,
+  "originalHeight": 1296,
+  "format": "PNG",
+  "bytes": 764316,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1417,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: crawler root pod super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1417_2027-01-01_1535_crawler-root-pod-super.png",
+  "thumb": "thumbs/1417_2027-01-01_1535_crawler-root-pod-super.webp",
+  "width": 320,
+  "height": 106,
+  "originalWidth": 1680,
+  "originalHeight": 556,
+  "format": "PNG",
+  "bytes": 89710,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1418,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: bloom spore spitter super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1418_2027-01-01_1535_bloom-spore-spitter-super.png",
+  "thumb": "thumbs/1418_2027-01-01_1535_bloom-spore-spitter-super.webp",
+  "width": 320,
+  "height": 56,
+  "originalWidth": 3700,
+  "originalHeight": 648,
+  "format": "PNG",
+  "bytes": 129046,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1419,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: bloom burrower super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1419_2027-01-01_1535_bloom-burrower-super.png",
+  "thumb": "thumbs/1419_2027-01-01_1535_bloom-burrower-super.webp",
+  "width": 320,
+  "height": 45,
+  "originalWidth": 3696,
+  "originalHeight": 516,
+  "format": "PNG",
+  "bytes": 123895,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1420,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: bloom mycelial node super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1420_2027-01-01_1535_bloom-mycelial-node-super.png",
+  "thumb": "thumbs/1420_2027-01-01_1535_bloom-mycelial-node-super.webp",
+  "width": 320,
+  "height": 103,
+  "originalWidth": 1512,
+  "originalHeight": 488,
+  "format": "PNG",
+  "bytes": 48492,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1421,
+  "date": "2027-01-01",
+  "time": "15:35",
+  "caption": "WIP proposed: bloom glider super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1421_2027-01-01_1535_bloom-glider-super.png",
+  "thumb": "thumbs/1421_2027-01-01_1535_bloom-glider-super.webp",
+  "width": 320,
+  "height": 79,
+  "originalWidth": 2945,
+  "originalHeight": 728,
+  "format": "PNG",
+  "bytes": 157785,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1422,
+  "date": "2027-01-01",
+  "time": "15:36",
+  "caption": "WIP proposed: bloom brood matriarch super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1422_2027-01-01_1536_bloom-brood-matriarch-super.png",
+  "thumb": "thumbs/1422_2027-01-01_1536_bloom-brood-matriarch-super.webp",
+  "width": 320,
+  "height": 44,
+  "originalWidth": 8000,
+  "originalHeight": 1096,
+  "format": "PNG",
+  "bytes": 438455,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1423,
+  "date": "2027-01-01",
+  "time": "15:36",
+  "caption": "WIP proposed: bloom river ambusher super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1423_2027-01-01_1536_bloom-river-ambusher-super.png",
+  "thumb": "thumbs/1423_2027-01-01_1536_bloom-river-ambusher-super.webp",
+  "width": 320,
+  "height": 23,
+  "originalWidth": 7755,
+  "originalHeight": 556,
+  "format": "PNG",
+  "bytes": 179042,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1424,
+  "date": "2027-01-01",
+  "time": "15:37",
+  "caption": "WIP proposed: crawler mite super rare super-infected sprite sheet, 4 isometric facings, after the sprite consistency pass",
+  "image": "images/1424_2027-01-01_1537_crawler-mite-super.png",
+  "thumb": "thumbs/1424_2027-01-01_1537_crawler-mite-super.webp",
+  "width": 320,
+  "height": 57,
+  "originalWidth": 2166,
+  "originalHeight": 388,
+  "format": "PNG",
+  "bytes": 133224,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1425,
+  "date": "2027-01-01",
+  "time": "15:39",
+  "caption": "WIP proposed: Spore King terrain arena with grid; the arena is his body, appendages are anchored to map features, and a crawler swarm covers the floor",
+  "image": "images/1425_2027-01-01_1539_spore-king-arena-map-grid.png",
+  "thumb": "thumbs/1425_2027-01-01_1539_spore-king-arena-map-grid.webp",
+  "width": 320,
+  "height": 265,
+  "originalWidth": 1400,
+  "originalHeight": 1160,
+  "format": "PNG",
+  "bytes": 211585,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1426,
+  "date": "2027-01-01",
+  "time": "15:39",
+  "caption": "WIP proposed: Spore King terrain arena without grid; the arena is his body, appendages are anchored to map features, and a crawler swarm covers the floor",
+  "image": "images/1426_2027-01-01_1539_spore-king-arena-map.png",
+  "thumb": "thumbs/1426_2027-01-01_1539_spore-king-arena-map.webp",
+  "width": 320,
+  "height": 265,
+  "originalWidth": 1400,
+  "originalHeight": 1160,
+  "format": "PNG",
+  "bytes": 200202,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1427,
+  "date": "2027-01-01",
+  "time": "15:39",
+  "caption": "WIP proposed: Spore King terrain appendage close-ups; the arena is his body, appendages are anchored to map features, and a crawler swarm covers the floor",
+  "image": "images/1427_2027-01-01_1539_spore-king-appendage-closeups.png",
+  "thumb": "thumbs/1427_2027-01-01_1539_spore-king-appendage-closeups.webp",
+  "width": 320,
+  "height": 160,
+  "originalWidth": 1040,
+  "originalHeight": 520,
+  "format": "PNG",
+  "bytes": 46584,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1428,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler mite junkyard biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1428_2027-01-01_1548_crawler-mite-junkyard.png",
+  "thumb": "thumbs/1428_2027-01-01_1548_crawler-mite-junkyard.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 57549,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1429,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler mite orbital biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1429_2027-01-01_1548_crawler-mite-orbital.png",
+  "thumb": "thumbs/1429_2027-01-01_1548_crawler-mite-orbital.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 59108,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1430,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler mite ruins biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1430_2027-01-01_1548_crawler-mite-ruins.png",
+  "thumb": "thumbs/1430_2027-01-01_1548_crawler-mite-ruins.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 60255,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1431,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler mite seraph biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1431_2027-01-01_1548_crawler-mite-seraph.png",
+  "thumb": "thumbs/1431_2027-01-01_1548_crawler-mite-seraph.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 58470,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1432,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler stalker junkyard biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1432_2027-01-01_1548_crawler-stalker-junkyard.png",
+  "thumb": "thumbs/1432_2027-01-01_1548_crawler-stalker-junkyard.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 281319,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1433,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler stalker orbital biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1433_2027-01-01_1548_crawler-stalker-orbital.png",
+  "thumb": "thumbs/1433_2027-01-01_1548_crawler-stalker-orbital.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 294568,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1434,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler stalker ruins biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1434_2027-01-01_1548_crawler-stalker-ruins.png",
+  "thumb": "thumbs/1434_2027-01-01_1548_crawler-stalker-ruins.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 299136,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1435,
+  "date": "2027-01-01",
+  "time": "15:48",
+  "caption": "WIP: crawler stalker seraph biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1435_2027-01-01_1548_crawler-stalker-seraph.png",
+  "thumb": "thumbs/1435_2027-01-01_1548_crawler-stalker-seraph.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 295574,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1436,
+  "date": "2027-01-01",
+  "time": "15:49",
+  "caption": "WIP: crawler mite wetlands biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1436_2027-01-01_1549_crawler-mite-wetlands.png",
+  "thumb": "thumbs/1436_2027-01-01_1549_crawler-mite-wetlands.webp",
+  "width": 320,
+  "height": 69,
+  "originalWidth": 1254,
+  "originalHeight": 272,
+  "format": "PNG",
+  "bytes": 58536,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1437,
+  "date": "2027-01-01",
+  "time": "15:49",
+  "caption": "WIP: crawler stalker wetlands biome variant rebuilt from the current v4 crawler sheet, after the sprite consistency pass",
+  "image": "images/1437_2027-01-01_1549_crawler-stalker-wetlands.png",
+  "thumb": "thumbs/1437_2027-01-01_1549_crawler-stalker-wetlands.webp",
+  "width": 320,
+  "height": 46,
+  "originalWidth": 4048,
+  "originalHeight": 584,
+  "format": "PNG",
+  "bytes": 293342,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1438,
+  "date": "2027-01-01",
+  "time": "15:49",
+  "caption": "WIP proposed: Bloom roster pairing, each base creature beside its rare super-infected variant, next to a 60 px human",
+  "image": "images/1438_2027-01-01_1549_roster-pairing-super-infected.png",
+  "thumb": "thumbs/1438_2027-01-01_1549_roster-pairing-super-infected.webp",
+  "width": 320,
+  "height": 31,
+  "originalWidth": 3470,
+  "originalHeight": 336,
+  "format": "PNG",
+  "bytes": 140161,
+  "collection": "unregistered_art_direction_game/mocks/sprites/creatures/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1363,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: wilderness road and grass close-up before and after",
+  "image": "images/1363_2027-01-01_1552_road-grass-before-after.png",
+  "thumb": "thumbs/1363_2027-01-01_1552_road-grass-before-after.webp",
+  "width": 320,
+  "height": 96,
+  "originalWidth": 3696,
+  "originalHeight": 1104,
+  "format": "PNG",
+  "bytes": 175001,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1362,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: wilderness strip before and after the ground texture pass, with scatter and unique features",
+  "image": "images/1362_2027-01-01_1552_wilderness-ground-before-after.png",
+  "thumb": "thumbs/1362_2027-01-01_1552_wilderness-ground-before-after.webp",
+  "width": 320,
+  "height": 357,
+  "originalWidth": 4322,
+  "originalHeight": 4820,
+  "format": "PNG",
+  "bytes": 647211,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1367,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: mycelial heart sprite",
+  "image": "images/1367_2027-01-01_1552_mycelial-heart-sprite.png",
+  "thumb": "thumbs/1367_2027-01-01_1552_mycelial-heart-sprite.webp",
+  "width": 320,
+  "height": 164,
+  "originalWidth": 1800,
+  "originalHeight": 924,
+  "format": "PNG",
+  "bytes": 32176,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1368,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: graded east forest around the mycelial heart",
+  "image": "images/1368_2027-01-01_1552_mycelial-heart-zone.png",
+  "thumb": "thumbs/1368_2027-01-01_1552_mycelial-heart-zone.webp",
+  "width": 320,
+  "height": 220,
+  "originalWidth": 3040,
+  "originalHeight": 2094,
+  "format": "PNG",
+  "bytes": 301254,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1365,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: fourteen unique features for the shipyard, port city and basin",
+  "image": "images/1365_2027-01-01_1552_unique-demo-features.png",
+  "thumb": "thumbs/1365_2027-01-01_1552_unique-demo-features.webp",
+  "width": 320,
+  "height": 230,
+  "originalWidth": 2704,
+  "originalHeight": 1944,
+  "format": "PNG",
+  "bytes": 166167,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1366,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: rocky and forest transitions, block sides and basin scatter props",
+  "image": "images/1366_2027-01-01_1552_transitions-and-scatter.png",
+  "thumb": "thumbs/1366_2027-01-01_1552_transitions-and-scatter.webp",
+  "width": 320,
+  "height": 437,
+  "originalWidth": 1864,
+  "originalHeight": 2544,
+  "format": "PNG",
+  "bytes": 148009,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1369,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: port basin overview marking Docktown southwest on the basin river and the mycelial heart in the east forest",
+  "image": "images/1369_2027-01-01_1552_overview-docktown-mycelial-heart.png",
+  "thumb": "thumbs/1369_2027-01-01_1552_overview-docktown-mycelial-heart.webp",
+  "width": 320,
+  "height": 262,
+  "originalWidth": 2268,
+  "originalHeight": 1856,
+  "format": "PNG",
+  "bytes": 258184,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1364,
+  "date": "2027-01-01",
+  "time": "15:52",
+  "caption": "WIP proposed: port street before and after, with cobbles, paving and weathered variants",
+  "image": "images/1364_2027-01-01_1552_port-street-before-after.png",
+  "thumb": "thumbs/1364_2027-01-01_1552_port-street-before-after.webp",
+  "width": 320,
+  "height": 475,
+  "originalWidth": 1826,
+  "originalHeight": 2708,
+  "format": "PNG",
+  "bytes": 205721,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1439,
+  "date": "2027-01-01",
+  "time": "17:00",
+  "caption": "WIP proposed: open basin height variation with rises, knolls, creek gully, terraces and mountain ridge",
+  "image": "images/1439_2027-01-01_1601_open-basin-height-variation.png",
+  "thumb": "thumbs/1439_2027-01-01_1601_open-basin-height-variation.webp",
+  "width": 320,
+  "height": 217,
+  "originalWidth": 4064,
+  "originalHeight": 2750,
+  "format": "PNG",
+  "bytes": 649253,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1440,
+  "date": "2027-01-01",
+  "time": "17:00",
+  "caption": "WIP proposed: uneven forest floor with root mounds, hollows, rocky steps and a log bridge over a ravine",
+  "image": "images/1440_2027-01-01_1601_forest-height-variation.png",
+  "thumb": "thumbs/1440_2027-01-01_1601_forest-height-variation.webp",
+  "width": 320,
+  "height": 223,
+  "originalWidth": 3552,
+  "originalHeight": 2474,
+  "format": "PNG",
+  "bytes": 481114,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": true,
+  "official": true
+ },
+ {
+  "number": 1441,
+  "date": "2027-01-01",
+  "time": "17:00",
+  "caption": "WIP proposed: basin terrain templates with a mega ravine, denser forest, a draw with small cliffs, a plateau lip and a river valley (cubes render hollow here; fix pending)",
+  "image": "images/1441_2027-01-01_1619_basin-terrain-templates.png",
+  "thumb": "thumbs/1441_2027-01-01_1619_basin-terrain-templates.webp",
+  "width": 320,
+  "height": 188,
+  "originalWidth": 4320,
+  "originalHeight": 2544,
+  "format": "PNG",
+  "bytes": 518048,
+  "collection": "assets/tiles/port_basin/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1442,
+  "date": "2027-01-01",
+  "time": "17:00",
+  "caption": "Playtest of prerelease demo-wip-184cfc1: port city shows flat ground only; buildings, props and height not wired into the renderer yet",
+  "image": "images/1442_2027-01-01_1659_playtest-port-city-flat.png",
+  "thumb": "thumbs/1442_2027-01-01_1659_playtest-port-city-flat.webp",
+  "width": 320,
+  "height": 180,
+  "originalWidth": 2716,
+  "originalHeight": 1531,
+  "format": "PNG",
+  "bytes": 1442247,
+  "collection": "releases/demo-wip-184cfc1",
   "copies": 0,
   "build_set": false,
   "official": true
