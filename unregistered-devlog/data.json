@@ -25954,5 +25954,41 @@
   "copies": 0,
   "build_set": false,
   "official": true
+ },
+ {
+  "number": 1443,
+  "date": "2027-01-01",
+  "time": "17:16",
+  "caption": "Build: demo patch 1 (444f5b0), port city buildings drawing with party of three",
+  "image": "images/1443_2027-01-01_1716_e796035e4ac32021998c0b6f36886dff648757c5c9110bd8aced45b.png",
+  "thumb": "thumbs/1443_2027-01-01_1716_e796035e4ac32021998c0b6f36886dff648757c5c9110bd8aced45b.webp",
+  "width": 320,
+  "height": 180,
+  "originalWidth": 1280,
+  "originalHeight": 720,
+  "format": "PNG",
+  "bytes": 159343,
+  "collection": "/cursor/stores/user/grok-bot/agents/4aa7bc35-3f4f-4b55-bcec-1070e6747230/assets/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
+ },
+ {
+  "number": 1444,
+  "date": "2027-01-01",
+  "time": "17:16",
+  "caption": "Build: demo patch 1 (444f5b0), basin with textured ground, height steps, trail and cliffs",
+  "image": "images/1444_2027-01-01_1716_517e23b779a2bef3f316494ea715e5cb6601f733986261882248150.png",
+  "thumb": "thumbs/1444_2027-01-01_1716_517e23b779a2bef3f316494ea715e5cb6601f733986261882248150.webp",
+  "width": 320,
+  "height": 180,
+  "originalWidth": 1280,
+  "originalHeight": 720,
+  "format": "PNG",
+  "bytes": 379556,
+  "collection": "/cursor/stores/user/grok-bot/agents/4aa7bc35-3f4f-4b55-bcec-1070e6747230/assets/",
+  "copies": 0,
+  "build_set": false,
+  "official": true
  }
 ]
